@@ -1,0 +1,7210 @@
+{
+  "records": [
+    {
+      "record": 14950,
+      "size": 1816521,
+      "headerChecksum": 251,
+      "edits": [
+        {
+          "literal": [
+            {
+              "hex": "FC89C5A3B624B2EE000000000000000000000000B1B71B00000006C9754F089A"
+            }
+          ]
+        },
+        {
+          "offset": 32,
+          "length": 765664
+        },
+        {
+          "literal": [
+            {
+              "hex": "40DC47110000000000000001800000186974656D5F64726F6E655F616E64726F69645F6D656C6565B6E881CD0000000000000001800000084974"
+            }
+          ]
+        },
+        {
+          "offset": 763200,
+          "length": 103
+        },
+        {
+          "literal": [
+            {
+              "hex": "080007905B8D1900000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_ANDROID_MELEE_NAME"
+            },
+            {
+              "hex": "000000C115A51F00000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_ANDROID_MELEE_DESC"
+            },
+            {
+              "hex": "0000004384B4220000000000000001800000"
+            },
+            {
+              "text": "#ITEM_DRONE_ANDROID_MELEE_SHORT_DESC"
+            },
+            {
+              "hex": "0067603FFD0000000000000001800000186974"
+            }
+          ]
+        },
+        {
+          "offset": 765152,
+          "length": 162
+        },
+        {
+          "literal": [
+            {
+              "hex": "921EB06800000000000000018000001B"
+            },
+            {
+              "text": "drone_player_summon_android"
+            }
+          ]
+        },
+        {
+          "offset": 480,
+          "length": 61
+        },
+        {
+          "literal": [
+            {
+              "hex": "CB0E037500000000000000018000001C6974656D5F64726F6E655F706973746F6C5F73696E676C655F687564CF8E3FA00000000000"
+            }
+          ]
+        },
+        {
+          "offset": 1073472,
+          "length": 51
+        },
+        {
+          "offset": 96,
+          "length": 44
+        },
+        {
+          "literal": [
+            {
+              "hex": "40400000000000000000000000000000000001400000000043750000000000003F8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 765632,
+          "length": 64
+        },
+        {
+          "literal": [
+            {
+              "hex": "1E8146DF0000000000000001800000186974656D5F64726F6E655F677561726469616E5F756E6974B6E881CD0000000000000001800000084974"
+            }
+          ]
+        },
+        {
+          "offset": 763200,
+          "length": 103
+        },
+        {
+          "literal": [
+            {
+              "hex": "080007A40A268B00000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_GUARDIAN_UNIT_NAME"
+            },
+            {
+              "hex": "000000D4C43E9100000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_GUARDIAN_UNIT_DESC"
+            },
+            {
+              "hex": "000000F9DC02940000000000000001800000"
+            },
+            {
+              "text": "#ITEM_DRONE_GUARDIAN_UNIT_SHORT_DESC"
+            },
+            {
+              "hex": "0067603FFD0000000000000001800000186974"
+            }
+          ]
+        },
+        {
+          "offset": 765152,
+          "length": 162
+        },
+        {
+          "literal": [
+            {
+              "hex": "1138FD5800000000000000018000001C"
+            },
+            {
+              "text": "drone_player_summon_guardian"
+            }
+          ]
+        },
+        {
+          "offset": 96,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "CB0E037500000000000000018000001C6974656D5F64726F6E655F706973746F6C5F73696E676C655F687564CF8E3FA00000000000"
+            }
+          ]
+        },
+        {
+          "offset": 1073472,
+          "length": 51
+        },
+        {
+          "offset": 96,
+          "length": 44
+        },
+        {
+          "literal": [
+            {
+              "hex": "40400000000000000000000000000000000001400000000043750000000000003F8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 765632,
+          "length": 64
+        },
+        {
+          "literal": [
+            {
+              "hex": "4B652BB00000000000000001800000186974656D5F64726F6E655F68756E7465725F626561636F6EB6E881CD0000000000000001800000084974"
+            }
+          ]
+        },
+        {
+          "offset": 763200,
+          "length": 103
+        },
+        {
+          "literal": [
+            {
+              "hex": "080007CC58B6FA00000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_HUNTER_BEACON_NAME"
+            },
+            {
+              "hex": "000000FD12CF0000000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_HUNTER_BEACON_DESC"
+            },
+            {
+              "hex": "000000CFEFFC830000000000000001800000"
+            },
+            {
+              "text": "#ITEM_DRONE_HUNTER_BEACON_SHORT_DESC"
+            },
+            {
+              "hex": "0067603FFD0000000000000001800000186974"
+            }
+          ]
+        },
+        {
+          "offset": 765152,
+          "length": 162
+        },
+        {
+          "literal": [
+            {
+              "hex": "0E0494C700000000000000018000001A"
+            },
+            {
+              "text": "drone_player_summon_hu"
+            }
+          ]
+        },
+        {
+          "offset": 760544,
+          "length": 46
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000000000000000000000018000000330783000CB0E037500000000000000018000001C6974656D5F64726F6E655F706973746F6C5F73696E676C655F687564CF8E3FA00000000000"
+            }
+          ]
+        },
+        {
+          "offset": 1073472,
+          "length": 51
+        },
+        {
+          "offset": 96,
+          "length": 44
+        },
+        {
+          "literal": [
+            {
+              "hex": "40400000000000000000000000000000000001400000000043750000000000003F8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 765632,
+          "length": 1048351
+        }
+      ]
+    },
+    {
+      "record": 24558,
+      "size": 4126283,
+      "headerChecksum": 251,
+      "edits": [
+        {
+          "literal": [
+            {
+              "hex": "FC89C5A3341BD6B700000000000000000000000033F63E008E35205C00000000"
+            }
+          ]
+        },
+        {
+          "offset": 32,
+          "length": 51
+        },
+        {
+          "literal": [
+            {
+              "hex": "57F3911DA30000000000"
+            }
+          ]
+        },
+        {
+          "offset": 20896,
+          "length": 38
+        },
+        {
+          "literal": [
+            {
+              "hex": "68"
+            }
+          ]
+        },
+        {
+          "offset": 4049632,
+          "length": 37
+        },
+        {
+          "offset": 375424,
+          "length": 76
+        },
+        {
+          "literal": [
+            {
+              "hex": "E100000000000043960000"
+            }
+          ]
+        },
+        {
+          "offset": 256,
+          "length": 1500278
+        },
+        {
+          "literal": [
+            {
+              "hex": "921EB06800000000000000018000001B"
+            },
+            {
+              "text": "drone_player_summon_android"
+            }
+          ]
+        },
+        {
+          "offset": 1243552,
+          "length": 61
+        },
+        {
+          "literal": [
+            {
+              "hex": "3F"
+            }
+          ]
+        },
+        {
+          "offset": 312064,
+          "length": 43
+        },
+        {
+          "literal": [
+            {
+              "hex": "44480000000000000000000000000000000000000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 1494784,
+          "length": 1108
+        },
+        {
+          "literal": [
+            {
+              "hex": "0886607000000000000000018000001E"
+            },
+            {
+              "text": "SKILL_as_player_summon_androi"
+            }
+          ]
+        },
+        {
+          "offset": 3091968,
+          "length": 48
+        },
+        {
+          "literal": [
+            {
+              "hex": "1138FD5800000000000000018000001C"
+            },
+            {
+              "text": "drone_player_summon_guardian"
+            }
+          ]
+        },
+        {
+          "offset": 330112,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "3F"
+            }
+          ]
+        },
+        {
+          "offset": 312064,
+          "length": 43
+        },
+        {
+          "literal": [
+            {
+              "hex": "44480000000000000000000000000000000000000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 1494784,
+          "length": 1108
+        },
+        {
+          "literal": [
+            {
+              "hex": "E4C54F5000000000000000018000001F"
+            },
+            {
+              "text": "SKILL_as_player_summon_guardian"
+            }
+          ]
+        },
+        {
+          "offset": 41728,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000E0494C700000000000000018000001A"
+            },
+            {
+              "text": "drone_player_summon_hunter"
+            }
+          ]
+        },
+        {
+          "offset": 592544,
+          "length": 106
+        },
+        {
+          "literal": [
+            {
+              "hex": "44480000000000000000000000000000000000000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 1494784,
+          "length": 1108
+        },
+        {
+          "literal": [
+            {
+              "hex": "868862BF00000000000000018000001D"
+            },
+            {
+              "text": "SKILL_as_player_summon_hunter"
+            }
+          ]
+        },
+        {
+          "offset": 84064,
+          "length": 48
+        },
+        {
+          "literal": [
+            {
+              "hex": "B153A9D9000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 1500544,
+          "length": 2621608
+        }
+      ]
+    },
+    {
+      "record": 32830,
+      "size": 14495594,
+      "headerChecksum": 251,
+      "edits": [
+        {
+          "literal": [
+            {
+              "hex": "FC89C5A3997FD685000000000000000000000000522FDD0000"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 39
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000FFA0000AF81164C7519000000000000000180000013424C415F6173"
+            }
+          ]
+        },
+        {
+          "offset": 2918144,
+          "length": 51
+        },
+        {
+          "offset": 1869472,
+          "length": 87
+        },
+        {
+          "offset": 758528,
+          "length": 84
+        },
+        {
+          "literal": [
+            {
+              "hex": "BCACBF31"
+            }
+          ]
+        },
+        {
+          "offset": 320,
+          "length": 2245210
+        },
+        {
+          "literal": [
+            {
+              "hex": "4D000000000000000000000000000000018000000330783000000000003F"
+            }
+          ]
+        },
+        {
+          "offset": 3240480,
+          "length": 183
+        },
+        {
+          "literal": [
+            {
+              "hex": "4B652BB0000000000000000180000018"
+            },
+            {
+              "text": "item_drone_hunter_beacon"
+            }
+          ]
+        },
+        {
+          "offset": 7882496,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000000000000000000000018000000330783000000000003F"
+            }
+          ]
+        },
+        {
+          "offset": 6520640,
+          "length": 78
+        },
+        {
+          "literal": [
+            {
+              "hex": "E2"
+            }
+          ]
+        },
+        {
+          "offset": 6486912,
+          "length": 152
+        },
+        {
+          "literal": [
+            {
+              "hex": "0E706C617965724861734974656D0419"
+            },
+            {
+              "text": "item_drone_guardian_uni"
+            }
+          ]
+        },
+        {
+          "offset": 6687072,
+          "length": 46
+        },
+        {
+          "offset": 5024,
+          "length": 68
+        },
+        {
+          "offset": 3195936,
+          "length": 176
+        },
+        {
+          "literal": [
+            {
+              "hex": "1E8146DF000000000000000180000018"
+            },
+            {
+              "text": "item_drone_guardian_unit"
+            }
+          ]
+        },
+        {
+          "offset": 3195872,
+          "length": 63
+        },
+        {
+          "offset": 150272,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "hex": "000000000180"
+            }
+          ]
+        },
+        {
+          "offset": 1216672,
+          "length": 34
+        },
+        {
+          "literal": [
+            {
+              "hex": "E2"
+            }
+          ]
+        },
+        {
+          "offset": 6486912,
+          "length": 152
+        },
+        {
+          "literal": [
+            {
+              "hex": "0E706C617965724861734974656D0419"
+            },
+            {
+              "text": "item_drone_android_melee"
+            },
+            {
+              "hex": "0100000000000000000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 3136,
+          "length": 50
+        },
+        {
+          "offset": 6336,
+          "length": 46
+        },
+        {
+          "offset": 3195936,
+          "length": 176
+        },
+        {
+          "literal": [
+            {
+              "hex": "40DC4711000000000000000180000018"
+            },
+            {
+              "text": "item_drone_android_melee"
+            }
+          ]
+        },
+        {
+          "offset": 3195872,
+          "length": 64
+        },
+        {
+          "offset": 5952,
+          "length": 84
+        },
+        {
+          "literal": [
+            {
+              "hex": "2B181EBF0000000000000001"
+            }
+          ]
+        },
+        {
+          "offset": 3209216,
+          "length": 88
+        },
+        {
+          "offset": 6144,
+          "length": 80
+        },
+        {
+          "offset": 30720,
+          "length": 85
+        },
+        {
+          "literal": [
+            {
+              "hex": "1A2A4A430000000000000001800000"
+            }
+          ]
+        },
+        {
+          "offset": 2293472,
+          "length": 89
+        },
+        {
+          "offset": 6144,
+          "length": 80
+        },
+        {
+          "offset": 30720,
+          "length": 85
+        },
+        {
+          "literal": [
+            {
+              "hex": "5E"
+            }
+          ]
+        },
+        {
+          "offset": 2295072,
+          "length": 95
+        },
+        {
+          "offset": 6144,
+          "length": 80
+        },
+        {
+          "offset": 455552,
+          "length": 121
+        },
+        {
+          "literal": [
+            {
+              "hex": "66"
+            }
+          ]
+        },
+        {
+          "offset": 3211552,
+          "length": 95
+        },
+        {
+          "offset": 6144,
+          "length": 49
+        },
+        {
+          "offset": 3683776,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "hex": "0600000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 7072,
+          "length": 109
+        },
+        {
+          "literal": [
+            {
+              "hex": "66"
+            }
+          ]
+        },
+        {
+          "offset": 3211552,
+          "length": 55
+        },
+        {
+          "literal": [
+            {
+              "hex": "3DD350"
+            }
+          ]
+        },
+        {
+          "offset": 3211904,
+          "length": 42
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 39
+        },
+        {
+          "literal": [
+            {
+              "hex": "000000000000000000000001"
+            }
+          ]
+        },
+        {
+          "offset": 22208,
+          "length": 104
+        },
+        {
+          "literal": [
+            {
+              "hex": "0AC3BC7B000000000000000180"
+            }
+          ]
+        },
+        {
+          "offset": 2275520,
+          "length": 168
+        },
+        {
+          "offset": 60864,
+          "length": 96
+        },
+        {
+          "literal": [
+            {
+              "hex": "02875CA60000000000"
+            }
+          ]
+        },
+        {
+          "offset": 2247328,
+          "length": 5356731
+        },
+        {
+          "offset": 1533792,
+          "length": 37
+        },
+        {
+          "offset": 3195936,
+          "length": 176
+        },
+        {
+          "literal": [
+            {
+              "hex": "4B652BB0000000000000000180000018"
+            },
+            {
+              "text": "item_drone_hunter_beacon"
+            }
+          ]
+        },
+        {
+          "offset": 7882496,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 7072,
+          "length": 109
+        },
+        {
+          "offset": 49664,
+          "length": 169
+        },
+        {
+          "offset": 39808,
+          "length": 156
+        },
+        {
+          "offset": 118720,
+          "length": 140
+        },
+        {
+          "offset": 3623808,
+          "length": 43
+        },
+        {
+          "literal": [
+            {
+              "hex": "000000000000000000000001800000033078"
+            }
+          ]
+        },
+        {
+          "offset": 221728,
+          "length": 98
+        },
+        {
+          "offset": 86912,
+          "length": 56
+        },
+        {
+          "literal": [
+            {
+              "hex": "F77B2816000000000000000180000012"
+            },
+            {
+              "text": "EventSavepointUsed"
+            },
+            {
+              "hex": "00"
+            }
+          ]
+        },
+        {
+          "offset": 1040928,
+          "length": 40
+        },
+        {
+          "offset": 758528,
+          "length": 132
+        },
+        {
+          "literal": [
+            {
+              "hex": "3BED9DE000000000000000018000002B474C424C5F"
+            }
+          ]
+        },
+        {
+          "offset": 7605088,
+          "length": 3555049
+        },
+        {
+          "offset": 444928,
+          "length": 37
+        },
+        {
+          "offset": 3195936,
+          "length": 176
+        },
+        {
+          "literal": [
+            {
+              "hex": "4B652BB0000000000000000180000018"
+            },
+            {
+              "text": "item_drone_hunter_beacon"
+            }
+          ]
+        },
+        {
+          "offset": 7882496,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000000000000000000000018000000330783000000000003F"
+            }
+          ]
+        },
+        {
+          "offset": 6520640,
+          "length": 78
+        },
+        {
+          "literal": [
+            {
+              "hex": "E2"
+            }
+          ]
+        },
+        {
+          "offset": 6486912,
+          "length": 152
+        },
+        {
+          "literal": [
+            {
+              "hex": "0E706C617965724861734974656D0419"
+            },
+            {
+              "text": "item_drone_guardian_uni"
+            }
+          ]
+        },
+        {
+          "offset": 6687072,
+          "length": 46
+        },
+        {
+          "offset": 5024,
+          "length": 68
+        },
+        {
+          "offset": 3195936,
+          "length": 176
+        },
+        {
+          "literal": [
+            {
+              "hex": "1E8146DF000000000000000180000018"
+            },
+            {
+              "text": "item_drone_guardian_unit"
+            }
+          ]
+        },
+        {
+          "offset": 3195872,
+          "length": 63
+        },
+        {
+          "offset": 150272,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "hex": "000000000180"
+            }
+          ]
+        },
+        {
+          "offset": 1216672,
+          "length": 34
+        },
+        {
+          "literal": [
+            {
+              "hex": "E2"
+            }
+          ]
+        },
+        {
+          "offset": 6486912,
+          "length": 152
+        },
+        {
+          "literal": [
+            {
+              "hex": "0E706C617965724861734974656D0419"
+            },
+            {
+              "text": "item_drone_android_melee"
+            },
+            {
+              "hex": "0100000000000000000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 3136,
+          "length": 50
+        },
+        {
+          "offset": 6336,
+          "length": 46
+        },
+        {
+          "offset": 3195936,
+          "length": 176
+        },
+        {
+          "literal": [
+            {
+              "hex": "40DC4711000000000000000180000018"
+            },
+            {
+              "text": "item_drone_android_melee"
+            }
+          ]
+        },
+        {
+          "offset": 3195872,
+          "length": 64
+        },
+        {
+          "offset": 687744,
+          "length": 168
+        },
+        {
+          "offset": 11111168,
+          "length": 124
+        },
+        {
+          "literal": [
+            {
+              "hex": "53F0"
+            }
+          ]
+        },
+        {
+          "offset": 982624,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000000000"
+            }
+          ]
+        },
+        {
+          "offset": 12174816,
+          "length": 175
+        },
+        {
+          "literal": [
+            {
+              "hex": "5157D32800000000000000018000000752696753"
+            }
+          ]
+        },
+        {
+          "offset": 11160704,
+          "length": 17769
+        },
+        {
+          "literal": [
+            {
+              "hex": "868862BF00000000000000018000001D"
+            },
+            {
+              "text": "SKILL_as_player_summon_hu"
+            }
+          ]
+        },
+        {
+          "offset": 11889504,
+          "length": 43
+        },
+        {
+          "offset": 2660000,
+          "length": 51
+        },
+        {
+          "literal": [
+            {
+              "hex": "01000000000000000000000000000000018000000330783000000000003F"
+            }
+          ]
+        },
+        {
+          "offset": 3240480,
+          "length": 183
+        },
+        {
+          "literal": [
+            {
+              "hex": "4B652BB0000000000000000180000018"
+            },
+            {
+              "text": "item_drone_hunter_beacon"
+            }
+          ]
+        },
+        {
+          "offset": 7882496,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "hex": "F77250E200000000000000018000001D"
+            },
+            {
+              "text": "SKILL_as_hunter_beacon_deploy"
+            }
+          ]
+        },
+        {
+          "offset": 687360,
+          "length": 39
+        },
+        {
+          "offset": 2660000,
+          "length": 88
+        },
+        {
+          "offset": 2053472,
+          "length": 156
+        },
+        {
+          "literal": [
+            {
+              "hex": "58095D780000000000"
+            }
+          ]
+        },
+        {
+          "offset": 11175584,
+          "length": 236
+        },
+        {
+          "literal": [
+            {
+              "hex": "3B2F4BA700000000000000018000001C"
+            },
+            {
+              "text": "char_hunter_beacon_companion"
+            }
+          ]
+        },
+        {
+          "offset": 11129984,
+          "length": 40
+        },
+        {
+          "literal": [
+            {
+              "hex": "F955921500000000000000018000001B"
+            },
+            {
+              "text": "SPAWN_as_hunter_beacon_init"
+            },
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 661888,
+          "length": 71
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E99"
+            }
+          ]
+        },
+        {
+          "offset": 1726688,
+          "length": 166
+        },
+        {
+          "offset": 11178400,
+          "length": 73
+        },
+        {
+          "literal": [
+            {
+              "hex": "F955921500000000000000018000001B"
+            },
+            {
+              "text": "SPAWN_as_hunter_beacon_ini"
+            }
+          ]
+        },
+        {
+          "offset": 78560,
+          "length": 89
+        },
+        {
+          "offset": 6435840,
+          "length": 181
+        },
+        {
+          "literal": [
+            {
+              "hex": "E4F79DBF00000000000000018000000B4E616D6541734368696C64000DF7603F30000000000000000180000017"
+            },
+            {
+              "text": "hunter_beacon_compani"
+            }
+          ]
+        },
+        {
+          "offset": 1696224,
+          "length": 83
+        },
+        {
+          "offset": 6347360,
+          "length": 159
+        },
+        {
+          "literal": [
+            {
+              "hex": "99"
+            }
+          ]
+        },
+        {
+          "offset": 6748384,
+          "length": 75
+        },
+        {
+          "literal": [
+            {
+              "text": " return end\n  local state = package.loaded.hunter_beacon_state or {}\n  package.loaded.hunter_beacon_state = state\n  state.name = contextObject:getName():getString()\n  logInfo(\"Hunter Beacon: registered \" .. state.name)\n  if state.recallHealth then\n    local health = PropertyValue:new(state.recallHealth)\n  "
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "Health\"), health)\n    state.recallHealth = nil\n  end\n  state.retaliation = nil\n  state.catchingUp = false\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_hunter_beacon_resume_follow\"), contextObject)\nend"
+            },
+            {
+              "hex": "00000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 7072,
+          "length": 109
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000000000000180000003"
+            }
+          ]
+        },
+        {
+          "offset": 78240,
+          "length": 32
+        },
+        {
+          "offset": 9621984,
+          "length": 253
+        },
+        {
+          "offset": 8296512,
+          "length": 33
+        },
+        {
+          "literal": [
+            {
+              "hex": "0EC7A73A0000000000"
+            }
+          ]
+        },
+        {
+          "offset": 12459584,
+          "length": 673
+        },
+        {
+          "offset": 1258240,
+          "length": 180
+        },
+        {
+          "literal": [
+            {
+              "hex": "ED41"
+            }
+          ]
+        },
+        {
+          "offset": 7259232,
+          "length": 761
+        },
+        {
+          "literal": [
+            {
+              "hex": "00"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 126
+        },
+        {
+          "literal": [
+            {
+              "hex": "020000000000000000000000018000000330"
+            }
+          ]
+        },
+        {
+          "offset": 10223552,
+          "length": 47
+        },
+        {
+          "offset": 394976,
+          "length": 65
+        },
+        {
+          "literal": [
+            {
+              "hex": "00"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "literal": [
+            {
+              "hex": "5590"
+            }
+          ]
+        },
+        {
+          "offset": 12453280,
+          "length": 38
+        },
+        {
+          "offset": 49760,
+          "length": 157
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "81"
+            }
+          ]
+        },
+        {
+          "offset": 6611904,
+          "length": 80
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 7072,
+          "length": 109
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "offset": 9022176,
+          "length": 97
+        },
+        {
+          "offset": 13600,
+          "length": 96
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "offset": 2468192,
+          "length": 109
+        },
+        {
+          "offset": 60864,
+          "length": 96
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "8AB785D600000000000000018000000B466F6C6C6F775370656564000344160000000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 39
+        },
+        {
+          "literal": [
+            {
+              "hex": "000000000000000000000001"
+            }
+          ]
+        },
+        {
+          "offset": 22208,
+          "length": 104
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "offset": 7519840,
+          "length": 33
+        },
+        {
+          "offset": 9931936,
+          "length": 72
+        },
+        {
+          "offset": 60864,
+          "length": 96
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "offset": 1750048,
+          "length": 129
+        },
+        {
+          "offset": 60864,
+          "length": 96
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "AE0E137200000000000000018000000A416374"
+            }
+          ]
+        },
+        {
+          "offset": 3608352,
+          "length": 62
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000000000000000000000018000"
+            }
+          ]
+        },
+        {
+          "offset": 1388480,
+          "length": 102
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000000000000180000003"
+            }
+          ]
+        },
+        {
+          "offset": 78240,
+          "length": 32
+        },
+        {
+          "offset": 1351136,
+          "length": 77
+        },
+        {
+          "literal": [
+            {
+              "hex": "8606FC4F00000000000000018000001E"
+            },
+            {
+              "text": "SKILL_as_hunter_beacon_dismi"
+            }
+          ]
+        },
+        {
+          "offset": 8749696,
+          "length": 40
+        },
+        {
+          "offset": 3874240,
+          "length": 51
+        },
+        {
+          "literal": [
+            {
+              "hex": "0100000000B14EB6BA0000000000000001800000074465737061776E00000000003F"
+            }
+          ]
+        },
+        {
+          "offset": 1876000,
+          "length": 143
+        },
+        {
+          "literal": [
+            {
+              "hex": "1CD5756B0000000000000001800000"
+            },
+            {
+              "text": "#SKILL_as_hunter_beacon_begin_trav"
+            }
+          ]
+        },
+        {
+          "offset": 2245440,
+          "length": 39
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E19"
+            }
+          ]
+        },
+        {
+          "offset": 4536000,
+          "length": 49
+        },
+        {
+          "offset": 424992,
+          "length": 37
+        },
+        {
+          "offset": 7218400,
+          "length": 40
+        },
+        {
+          "offset": 7218400,
+          "length": 40
+        },
+        {
+          "offset": 7218400,
+          "length": 100
+        },
+        {
+          "literal": [
+            {
+              "hex": "A69298B5000000000000000180000017"
+            },
+            {
+              "text": "hunter_idle_searchfront"
+            },
+            {
+              "hex": "003E99999A00000000000000000000000180000003307830000000"
+            }
+          ]
+        },
+        {
+          "offset": 3872,
+          "length": 94
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "FF"
+            }
+          ]
+        },
+        {
+          "offset": 703776,
+          "length": 193
+        },
+        {
+          "offset": 229120,
+          "length": 60
+        },
+        {
+          "offset": 29376,
+          "length": 45
+        },
+        {
+          "offset": 7653632,
+          "length": 188
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000000000000180000003"
+            }
+          ]
+        },
+        {
+          "offset": 78240,
+          "length": 32
+        },
+        {
+          "offset": 723200,
+          "length": 77
+        },
+        {
+          "literal": [
+            {
+              "hex": "C28437A80000000000000001800000"
+            },
+            {
+              "text": "$SKILL_as_hunter_beacon_resume_follow"
+            }
+          ]
+        },
+        {
+          "offset": 23136,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E"
+            }
+          ]
+        },
+        {
+          "offset": 12677408,
+          "length": 50
+        },
+        {
+          "literal": [
+            {
+              "hex": "060000000000000000000000000000000180000003307830003E8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 372160,
+          "length": 45
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "offset": 1750048,
+          "length": 129
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 372160,
+          "length": 45
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "literal": [
+            {
+              "hex": "FF"
+            }
+          ]
+        },
+        {
+          "offset": 703776,
+          "length": 97
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E8000003F"
+            }
+          ]
+        },
+        {
+          "offset": 1315936,
+          "length": 103
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "80000AC16C6F63616C2066756E6374696F6E2064697374616E636546726F6D506C617965722868756E7465722C20706C61796572290A20206C6F63616C20706F736974696F6E203D"
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n\nlocal function updateEnemyRetaliation(hunter, state)\n  local level, player = getLevel(), getPlayer()\n  if not level or not player then return end\n\n  local hunterName = hunter:getName()\n  local currentEnemy = ObjectName:new(\"CurrentEnemy\")\n  local v"
+            }
+          ]
+        },
+        {
+          "offset": 11469824,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunter:get(currentEnemy, value) then return end\n  local enemyName = value:asObjectName()\n  if enemyName == hunterName or enemyName == player:getName() then return end\n  local name = enemyName:getString()\n  local enemy = level:getByName(enemyName)\n  if not enemy or not enemy:get(ObjectName:new(\"Health\"), value) then return end\n  local health = value:asFloat()\n  if health <= 0 then return end\n\n  local record = state.retaliation\n  local newTarget = not record or record.target ~= name\n  if newTarget then\n    record = { target = name, health = health, ticks = 0 }\n    state.retaliation = record\n  end\n  local hit = newTarget or health < record.health\n  record.health = health\n\n  if not enemy:get(ObjectName:new(\"ObjectNameLastAffectedBy\"), value)\n      or value:asObjectName() ~= hunterName then\n    record.ticks = 0\n    return\n  end\n  if hit then record.ticks = 6 end\n  if record.ticks <= 0 then return end\n  record.ticks = record.ticks - 1\n  if not enemy:get(currentEnemy, value) or value:asObjectName() == hunterName then return end\n  value:fromObjectName(hunterName)\n  enemy:set(currentEnemy, value)\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.hunter_beacon_state\n  if not contextObject or not state or contextObject:getName():getString() ~= state.name then return end\n  local marker = PropertyValue:new()"
+            }
+          ]
+        },
+        {
+          "offset": 6637632,
+          "length": 44
+        },
+        {
+          "literal": [
+            {
+              "text": "NameAsChild\"), marker)\n      or marker:asObjectName() ~= ObjectName:new(\"hunter_beacon_companion\") then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "hex": "3A"
+            }
+          ]
+        },
+        {
+          "offset": 6581984,
+          "length": 35
+        },
+        {
+          "literal": [
+            {
+              "text": "SKILL_as_hunter_beacon_resume_follow_again\"), contextObject)\n  if not state.catchingUp then\n    updateEnemyRetaliation(contextObject, state)\n    return\n  end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance then return end\n  if distance > 260 then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_hunter_beacon_rearm_combat\"), contextObject)\n  state.catchingUp = false\nend"
+            },
+            {
+              "hex": "00000000000000000000000000000180000003307830003E851EB83F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 52
+        },
+        {
+          "offset": 6347360,
+          "length": 158
+        },
+        {
+          "literal": [
+            {
+              "hex": "04"
+            },
+            {
+              "text": "/local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.hunter_beacon_state\n  if not contextObject or not state or state.catchingUp or contextObject:getName():getString() ~= state.name then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance or distance <= 320 then return end\n\n  local value = PropertyValue:new()\n  value:fromObjectName(player:getName())\n"
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "FollowTargetName\"), value)\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_hunter_beacon_begin_travel\"), contextObject)\n  state.catchingUp = true\nend"
+            },
+            {
+              "hex": "0000000000000000000000000180000003307830003E851EB83F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 113728,
+          "length": 54
+        },
+        {
+          "offset": 6347360,
+          "length": 158
+        },
+        {
+          "literal": [
+            {
+              "hex": "04"
+            },
+            {
+              "text": "/local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.hunter_beacon_state\n  if not contextObject or not state or state.catchingUp or contextObject:getName():getString() ~= state.name then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance or distance <= 320 then return end\n\n  local value = PropertyValue:new()\n  value:fromObjectName(player:getName())\n"
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "FollowTargetName\"), value)\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_hunter_beacon_begin_travel\"), contextObject)\n  state.catchingUp = true\nend"
+            },
+            {
+              "hex": "0000000000000000000000000180000003307830003E851EB83F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "literal": [
+            {
+              "hex": "0F00"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 52
+        },
+        {
+          "offset": 6347360,
+          "length": 158
+        },
+        {
+          "literal": [
+            {
+              "hex": "04"
+            },
+            {
+              "text": "/local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.hunter_beacon_state\n  if not contextObject or not state or state.catchingUp or contextObject:getName():getString() ~= state.name then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance or distance <= 320 then return end\n\n  local value = PropertyValue:new()\n  value:fromObjectName(player:getName())\n"
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "FollowTargetName\"), value)\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_hunter_beacon_begin_travel\"), contextObject)\n  state.catchingUp = true\nend"
+            },
+            {
+              "hex": "00616148690000000000000001800000"
+            },
+            {
+              "text": "*SKILL_as_hunter_beacon_resume_follow_agai"
+            }
+          ]
+        },
+        {
+          "offset": 2643488,
+          "length": 39
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E"
+            }
+          ]
+        },
+        {
+          "offset": 12677408,
+          "length": 50
+        },
+        {
+          "literal": [
+            {
+              "hex": "060000000000000000000000000000000180000003307830003E8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 372160,
+          "length": 45
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "offset": 1750048,
+          "length": 129
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 372160,
+          "length": 45
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "literal": [
+            {
+              "hex": "FF"
+            }
+          ]
+        },
+        {
+          "offset": 703776,
+          "length": 97
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E8000003F"
+            }
+          ]
+        },
+        {
+          "offset": 1315936,
+          "length": 103
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "80000ABB6C6F63616C2066756E6374696F6E2064697374616E636546726F6D506C617965722868756E7465722C20706C61796572290A20206C6F63616C20706F736974696F6E203D"
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n\nlocal function updateEnemyRetaliation(hunter, state)\n  local level, player = getLevel(), getPlayer()\n  if not level or not player then return end\n\n  local hunterName = hunter:getName()\n  local currentEnemy = ObjectName:new(\"CurrentEnemy\")\n  local v"
+            }
+          ]
+        },
+        {
+          "offset": 11469824,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunter:get(currentEnemy, value) then return end\n  local enemyName = value:asObjectName()\n  if enemyName == hunterName or enemyName == player:getName() then return end\n  local name = enemyName:getString()\n  local enemy = level:getByName(enemyName)\n  if not enemy or not enemy:get(ObjectName:new(\"Health\"), value) then return end\n  local health = value:asFloat()\n  if health <= 0 then return end\n\n  local record = state.retaliation\n  local newTarget = not record or record.target ~= name\n  if newTarget then\n    record = { target = name, health = health, ticks = 0 }\n    state.retaliation = record\n  end\n  local hit = newTarget or health < record.health\n  record.health = health\n\n  if not enemy:get(ObjectName:new(\"ObjectNameLastAffectedBy\"), value)\n      or value:asObjectName() ~= hunterName then\n    record.ticks = 0\n    return\n  end\n  if hit then record.ticks = 6 end\n  if record.ticks <= 0 then return end\n  record.ticks = record.ticks - 1\n  if not enemy:get(currentEnemy, value) or value:asObjectName() == hunterName then return end\n  value:fromObjectName(hunterName)\n  enemy:set(currentEnemy, value)\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.hunter_beacon_state\n  if not contextObject or not state or contextObject:getName():getString() ~= state.name then return end\n  local marker = PropertyValue:new()"
+            }
+          ]
+        },
+        {
+          "offset": 6637632,
+          "length": 44
+        },
+        {
+          "literal": [
+            {
+              "text": "NameAsChild\"), marker)\n      or marker:asObjectName() ~= ObjectName:new(\"hunter_beacon_companion\") then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "hex": "3A"
+            }
+          ]
+        },
+        {
+          "offset": 6581984,
+          "length": 35
+        },
+        {
+          "literal": [
+            {
+              "text": "SKILL_as_hunter_beacon_resume_follow\"), contextObject)\n  if not state.catchingUp then\n    updateEnemyRetaliation(contextObject, state)\n    return\n  end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance then return end\n  if distance > 260 then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_hunter_beacon_rearm_combat\"), contextObject)\n  state.catchingUp = false\nend"
+            },
+            {
+              "hex": "0000000000000000000000000180000003307830003E851EB83F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 52
+        },
+        {
+          "offset": 6347360,
+          "length": 158
+        },
+        {
+          "literal": [
+            {
+              "hex": "04"
+            },
+            {
+              "text": "/local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.hunter_beacon_state\n  if not contextObject or not state or state.catchingUp or contextObject:getName():getString() ~= state.name then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance or distance <= 320 then return end\n\n  local value = PropertyValue:new()\n  value:fromObjectName(player:getName())\n"
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "FollowTargetName\"), value)\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_hunter_beacon_begin_travel\"), contextObject)\n  state.catchingUp = true\nend"
+            },
+            {
+              "hex": "0000000000000000000000000180000003307830003E851EB83F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 113728,
+          "length": 54
+        },
+        {
+          "offset": 6347360,
+          "length": 158
+        },
+        {
+          "literal": [
+            {
+              "hex": "04"
+            },
+            {
+              "text": "/local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.hunter_beacon_state\n  if not contextObject or not state or state.catchingUp or contextObject:getName():getString() ~= state.name then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance or distance <= 320 then return end\n\n  local value = PropertyValue:new()\n  value:fromObjectName(player:getName())\n"
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "FollowTargetName\"), value)\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_hunter_beacon_begin_travel\"), contextObject)\n  state.catchingUp = true\nend"
+            },
+            {
+              "hex": "0000000000000000000000000180000003307830003E851EB83F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "literal": [
+            {
+              "hex": "0F00"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 52
+        },
+        {
+          "offset": 6347360,
+          "length": 158
+        },
+        {
+          "literal": [
+            {
+              "hex": "04"
+            },
+            {
+              "text": "/local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.hunter_beacon_state\n  if not contextObject or not state or state.catchingUp or contextObject:getName():getString() ~= state.name then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance or distance <= 320 then return end\n\n  local value = PropertyValue:new()\n  value:fromObjectName(player:getName())\n"
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "FollowTargetName\"), value)\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_hunter_beacon_begin_travel\"), contextObject)\n  state.catchingUp = true\nend"
+            },
+            {
+              "hex": "006F190FE50000000000000001800000"
+            },
+            {
+              "text": "#SKILL_as_hunter_beacon_rearm_comba"
+            }
+          ]
+        },
+        {
+          "offset": 78560,
+          "length": 38
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E19"
+            }
+          ]
+        },
+        {
+          "offset": 4536000,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "hex": "06000000000000000000000000000000018000000330783000000000003F"
+            }
+          ]
+        },
+        {
+          "offset": 1268160,
+          "length": 187
+        },
+        {
+          "literal": [
+            {
+              "hex": "ED41"
+            }
+          ]
+        },
+        {
+          "offset": 7259232,
+          "length": 757
+        },
+        {
+          "offset": 4504032,
+          "length": 96
+        },
+        {
+          "offset": 229120,
+          "length": 60
+        },
+        {
+          "offset": 1351136,
+          "length": 77
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000000000000000000000018000"
+            }
+          ]
+        },
+        {
+          "offset": 5051520,
+          "length": 102
+        },
+        {
+          "offset": 229120,
+          "length": 60
+        },
+        {
+          "offset": 747520,
+          "length": 109
+        },
+        {
+          "offset": 4504032,
+          "length": 96
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000000000000180000003"
+            }
+          ]
+        },
+        {
+          "offset": 78240,
+          "length": 32
+        },
+        {
+          "offset": 6394336,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "07"
+            }
+          ]
+        },
+        {
+          "offset": 489824,
+          "length": 48
+        },
+        {
+          "literal": [
+            {
+              "hex": "E4C54F5000000000000000018000001F"
+            },
+            {
+              "text": "SKILL_as_player_summon_guardia"
+            }
+          ]
+        },
+        {
+          "offset": 1386176,
+          "length": 38
+        },
+        {
+          "offset": 2660000,
+          "length": 51
+        },
+        {
+          "literal": [
+            {
+              "hex": "0100000000000000000000000000000001800000033078300000"
+            }
+          ]
+        },
+        {
+          "offset": 239296,
+          "length": 107
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "800008A56C6F63616C2066756E6374696F6E2064697374616E636546726F6D506C617965722868756E7465722C20706C61796572290A20206C6F63616C20706F736974696F6E203D"
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n\nlocal function recallCompanion(companion, owner, state, health)\n  local sequences"
+            }
+          ]
+        },
+        {
+          "offset": 6596896,
+          "length": 52
+        },
+        {
+          "literal": [
+            {
+              "text": "deploy = ObjectName:new(\"SKILL_as_guardian_beacon_deploy\")\n  if sequences:getActionSequenceInstance(deploy, owner) then return end\n  state.recallHealth = health and health > 0 and health or nil\n  state.name = nil\n  sequences:"
+            }
+          ]
+        },
+        {
+          "offset": 6581984,
+          "length": 35
+        },
+        {
+          "literal": [
+            {
+              "text": "SKILL_as_guardian_beacon_dismiss\"), companion)\n  sequences:playActionSequence(deploy, owner)\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "level = getLevel()\n  if not level or not contextObject then return end\n  local sequences"
+            }
+          ]
+        },
+        {
+          "offset": 6596896,
+          "length": 52
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.guardian_beacon_state or {}\n  package.loaded.guardian_beacon_state = state\n  local hunter = state.name and"
+            }
+          ]
+        },
+        {
+          "offset": 1337440,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "text": "state.name))\n  local deploy = ObjectName:new(\"SKILL_as_guardian_beacon_deploy\")\n  local v"
+            }
+          ]
+        },
+        {
+          "offset": 11469824,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "text": "hunter and hunter:get(ObjectName:new(\"NameAsChild\"), value)\n      and value:asObjectName() == ObjectName:new(\"guardian_beacon_companion\") then\n"
+            }
+          ]
+        },
+        {
+          "offset": 14356320,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": "distance = player and distanceFromPlayer(hunter, player)\n    local health = hunter:get(ObjectName:new(\"Health\"), value) and value:asFloat()\n    if (health and health <= 0) or (distance and distance > 1200) then\n      recallCompanion(hunter, contextObject, state, health)\n      return\n    end\n    logInfo(\"Guardian Beacon: dismissing the active Perimeter Guardian\")\n    sequences:"
+            }
+          ]
+        },
+        {
+          "offset": 6581984,
+          "length": 35
+        },
+        {
+          "literal": [
+            {
+              "text": "SKILL_as_guardian_beacon_dismiss\"), hunter)\n    return\n  end\n  state.name = nil\n  if not sequences:getActionSequenceInstance(deploy, contextObject) then\n    logInfo(\"Guardian Beacon: deploying a Perimeter Guardian\")\n    sequences:playActionSequence(deploy, contextObject)\n  end\nend"
+            },
+            {
+              "hex": "0000004295E1F300000000000000018000001F"
+            },
+            {
+              "text": "SKILL_as_guardian_beacon_deplo"
+            }
+          ]
+        },
+        {
+          "offset": 6834176,
+          "length": 39
+        },
+        {
+          "offset": 1374592,
+          "length": 87
+        },
+        {
+          "offset": 2053472,
+          "length": 156
+        },
+        {
+          "literal": [
+            {
+              "hex": "58095D780000000000"
+            }
+          ]
+        },
+        {
+          "offset": 11175584,
+          "length": 236
+        },
+        {
+          "literal": [
+            {
+              "hex": "F9AC2843000000000000000180000014"
+            },
+            {
+              "text": "char_beacon_guardian"
+            }
+          ]
+        },
+        {
+          "offset": 11129984,
+          "length": 40
+        },
+        {
+          "literal": [
+            {
+              "hex": "C7AFC6A600000000000000018000001D"
+            },
+            {
+              "text": "SPAWN_as_guardian_beacon_i"
+            }
+          ]
+        },
+        {
+          "offset": 1819904,
+          "length": 38
+        },
+        {
+          "literal": [
+            {
+              "hex": "00"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 39
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E99"
+            }
+          ]
+        },
+        {
+          "offset": 1726688,
+          "length": 166
+        },
+        {
+          "offset": 11178400,
+          "length": 73
+        },
+        {
+          "literal": [
+            {
+              "hex": "C7AFC6A600000000000000018000001D"
+            },
+            {
+              "text": "SPAWN_as_guardian_beacon_ini"
+            }
+          ]
+        },
+        {
+          "offset": 8183168,
+          "length": 87
+        },
+        {
+          "offset": 10709568,
+          "length": 125
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "E4F79DBF00000000000000018000000B4E616D6541734368696C64000DF1ED1B5F000000000000000180000019"
+            },
+            {
+              "text": "guardian_beacon_companion"
+            },
+            {
+              "hex": "000000000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 39
+        },
+        {
+          "literal": [
+            {
+              "hex": "000000000000000000000001800000033078300000"
+            }
+          ]
+        },
+        {
+          "offset": 239296,
+          "length": 107
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "800002D2"
+            }
+          ]
+        },
+        {
+          "offset": 6748384,
+          "length": 75
+        },
+        {
+          "literal": [
+            {
+              "text": " return end\n  local state = package.loaded.guardian_beacon_state or {}\n  package.loaded.guardian_beacon_state = state\n  state.name = contextObject:getName():getString()\n  logInfo(\"Guardian Beacon: registered \" .. state.name)\n  if state.recallHealth then\n    local health = PropertyValue:new(state.recallHealth)\n  "
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "Health\"), health)\n    state.recallHealth = nil\n  end\n  state.retaliation = nil\n  state.catchingUp = false\n  state.stallOrigin = nil\n  state.stallTicks = 0\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_guardian_beacon_resume_follow\"), contextObject)\nend"
+            },
+            {
+              "hex": "000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 7072,
+          "length": 109
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000000000000180000003"
+            }
+          ]
+        },
+        {
+          "offset": 78240,
+          "length": 32
+        },
+        {
+          "offset": 9621984,
+          "length": 253
+        },
+        {
+          "offset": 1264864,
+          "length": 33
+        },
+        {
+          "literal": [
+            {
+              "hex": "80000000"
+            }
+          ]
+        },
+        {
+          "offset": 6235008,
+          "length": 200
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 24096,
+          "length": 59
+        },
+        {
+          "literal": [
+            {
+              "hex": "919D230700000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 12785856,
+          "length": 93
+        },
+        {
+          "offset": 1258240,
+          "length": 180
+        },
+        {
+          "literal": [
+            {
+              "hex": "ED41"
+            }
+          ]
+        },
+        {
+          "offset": 7259232,
+          "length": 761
+        },
+        {
+          "literal": [
+            {
+              "hex": "00"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 126
+        },
+        {
+          "literal": [
+            {
+              "hex": "020000000000000000000000018000000330"
+            }
+          ]
+        },
+        {
+          "offset": 10223552,
+          "length": 47
+        },
+        {
+          "offset": 394976,
+          "length": 65
+        },
+        {
+          "literal": [
+            {
+              "hex": "00"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "literal": [
+            {
+              "hex": "5590"
+            }
+          ]
+        },
+        {
+          "offset": 12453280,
+          "length": 38
+        },
+        {
+          "offset": 49760,
+          "length": 157
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "81"
+            }
+          ]
+        },
+        {
+          "offset": 6611904,
+          "length": 80
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 7072,
+          "length": 109
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "offset": 9022176,
+          "length": 97
+        },
+        {
+          "offset": 13600,
+          "length": 96
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "offset": 2468192,
+          "length": 109
+        },
+        {
+          "offset": 60864,
+          "length": 96
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "8AB785D600000000000000018000000B466F6C6C6F775370656564000344160000000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 39
+        },
+        {
+          "literal": [
+            {
+              "hex": "000000000000000000000001"
+            }
+          ]
+        },
+        {
+          "offset": 22208,
+          "length": 104
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "offset": 7519840,
+          "length": 33
+        },
+        {
+          "offset": 9931936,
+          "length": 72
+        },
+        {
+          "offset": 60864,
+          "length": 96
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "offset": 1750048,
+          "length": 129
+        },
+        {
+          "offset": 60864,
+          "length": 96
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "AE0E137200000000000000018000000A416374"
+            }
+          ]
+        },
+        {
+          "offset": 3608352,
+          "length": 62
+        },
+        {
+          "literal": [
+            {
+              "hex": "000000000000000000000001"
+            }
+          ]
+        },
+        {
+          "offset": 22208,
+          "length": 104
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "offset": 12256320,
+          "length": 113
+        },
+        {
+          "offset": 4074688,
+          "length": 144
+        },
+        {
+          "offset": 1351136,
+          "length": 77
+        },
+        {
+          "literal": [
+            {
+              "hex": "94D8AF7E0000000000000001800000"
+            },
+            {
+              "text": " SKILL_as_guardian_beacon_dismiss"
+            }
+          ]
+        },
+        {
+          "offset": 82176,
+          "length": 87
+        },
+        {
+          "literal": [
+            {
+              "hex": "0100000000B14EB6BA0000000000000001800000074465737061776E00000000003F"
+            }
+          ]
+        },
+        {
+          "offset": 1876000,
+          "length": 143
+        },
+        {
+          "literal": [
+            {
+              "hex": "0D695CFC0000000000000001800000"
+            },
+            {
+              "text": "%SKILL_as_guardian_beacon_begin_trave"
+            }
+          ]
+        },
+        {
+          "offset": 7720352,
+          "length": 40
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E19"
+            }
+          ]
+        },
+        {
+          "offset": 4536000,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "hex": "020000000000000000000000000000000180000003307830000000"
+            }
+          ]
+        },
+        {
+          "offset": 3872,
+          "length": 94
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "FF"
+            }
+          ]
+        },
+        {
+          "offset": 703776,
+          "length": 193
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000000000000180000003"
+            }
+          ]
+        },
+        {
+          "offset": 78240,
+          "length": 32
+        },
+        {
+          "offset": 723200,
+          "length": 77
+        },
+        {
+          "literal": [
+            {
+              "hex": "DE7B34570000000000000001800000"
+            },
+            {
+              "text": "&SKILL_as_guardian_beacon_resume_follow"
+            }
+          ]
+        },
+        {
+          "offset": 26656,
+          "length": 38
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E"
+            }
+          ]
+        },
+        {
+          "offset": 12677408,
+          "length": 50
+        },
+        {
+          "literal": [
+            {
+              "hex": "050000000000000000000000000000000180000003307830003E8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 372160,
+          "length": 45
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "offset": 1750048,
+          "length": 129
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 372160,
+          "length": 45
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "literal": [
+            {
+              "hex": "FF"
+            }
+          ]
+        },
+        {
+          "offset": 703776,
+          "length": 97
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E8000003F"
+            }
+          ]
+        },
+        {
+          "offset": 1315936,
+          "length": 103
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "800010"
+            },
+            {
+              "text": " local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n\nlocal function updateEnemyRetaliation(hunter, state)\n  local level, player = getLevel(), getPlayer()\n  if not level or not player then return end\n\n  local hunterName = hunter:getName()\n  local currentEnemy = ObjectName:new(\"CurrentEnemy\")\n  local v"
+            }
+          ]
+        },
+        {
+          "offset": 11469824,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunter:get(currentEnemy, value) then return end\n  local enemyName = value:asObjectName()\n  if enemyName == hunterName or enemyName == player:getName() then return end\n  local name = enemyName:getString()\n  local enemy = level:getByName(enemyName)\n  if not enemy or not enemy:get(ObjectName:new(\"Health\"), value) then return end\n  local health = value:asFloat()\n  if health <= 0 then return end\n\n  local record = state.retaliation\n  local newTarget = not record or record.target ~= name\n  if newTarget then\n    record = { target = name, health = health, ticks = 0 }\n    state.retaliation = record\n  end\n  local hit = newTarget or health < record.health\n  record.health = health\n\n  if not enemy:get(ObjectName:new(\"ObjectNameLastAffectedBy\"), value)\n      or value:asObjectName() ~= hunterName then\n    record.ticks = 0\n    return\n  end\n  if hit then record.ticks = 6 end\n  if record.ticks <= 0 then return end\n  record.ticks = record.ticks - 1\n  if not enemy:get(currentEnemy, value) or value:asObjectName() == hunterName then return end\n  value:fromObjectName(hunterName)\n  enemy:set(currentEnemy, value)\nend\n\nlocal function recallCompanion(companion, owner, state, health)\n  local sequences"
+            }
+          ]
+        },
+        {
+          "offset": 6596896,
+          "length": 52
+        },
+        {
+          "literal": [
+            {
+              "text": "deploy = ObjectName:new(\"SKILL_as_guardian_beacon_deploy\")\n  if sequences:getActionSequenceInstance(deploy, owner) then return end\n  state.recallHealth = health and health > 0 and health or nil\n  state.name = nil\n  sequences:"
+            }
+          ]
+        },
+        {
+          "offset": 6581984,
+          "length": 35
+        },
+        {
+          "literal": [
+            {
+              "text": "SKILL_as_guardian_beacon_dismiss\"), companion)\n  sequences:playActionSequence(deploy, owner)\nend\n\nlocal function recoverFromStall(companion, player, state, distance)\n  if distance <= 1200 then\n    state.stallOrigin = nil\n    state.stallTicks = 0\n    return\n  end\n\n  local v"
+            }
+          ]
+        },
+        {
+          "offset": 11469824,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "636F6D70616E696F6E3A"
+            }
+          ]
+        },
+        {
+          "offset": 6913728,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "text": "value) then return end\n  local position = value:asVector3()\n  if not state.stallOrigin or (position - state.stallOrigin):length() > 75 then\n    state.stallOrigin = Vector3:new(position.x, position.y, position.z)\n    state.stallTicks = 0\n    return\n  end\n\n  state.stallTicks = state.stallTicks + 1\n  if state.stallTicks < 16 or not companion:get(ObjectName:new(\"Health\"), value) then return end\n  local health = value:asFloat()\n  if health > 0 then recallCompanion(companion, player, state, health) end\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.guardian_beacon_state\n  if not contextObject or not state or contextObject:getName():getString() ~= state.name then return end\n  local marker = PropertyValue:new()"
+            }
+          ]
+        },
+        {
+          "offset": 6637632,
+          "length": 44
+        },
+        {
+          "literal": [
+            {
+              "text": "NameAsChild\"), marker)\n      or marker:asObjectName() ~= ObjectName:new(\"guardian_beacon_companion\") then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "hex": "3A"
+            }
+          ]
+        },
+        {
+          "offset": 6581984,
+          "length": 35
+        },
+        {
+          "literal": [
+            {
+              "text": "SKILL_as_guardian_beacon_resume_follow_again\"), contextObject)\n  if not state.catchingUp then\n    updateEnemyRetaliation(contextObject, state)\n    return\n  end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance then return end\n  if distance > 260 then\n    recoverFromStall(contextObject, player, state, distance)\n    return\n  end\n  state.stallOrigin = nil\n  state.stallTicks = 0\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_guardian_beacon_rearm_combat\"), contextObject)\n  state.catchingUp = false\nend"
+            },
+            {
+              "hex": "00000000000000000000000180000003307830003E851EB83F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 52
+        },
+        {
+          "offset": 6347360,
+          "length": 158
+        },
+        {
+          "literal": [
+            {
+              "hex": "04"
+            },
+            {
+              "text": "3local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.guardian_beacon_state\n  if not contextObject or not state or state.catchingUp or contextObject:getName():getString() ~= state.name then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance or distance <= 320 then return end\n\n  local value = PropertyValue:new()\n  value:fromObjectName(player:getName())\n"
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "FollowTargetName\"), value)\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_guardian_beacon_begin_travel\"), contextObject)\n  state.catchingUp = true\nend"
+            },
+            {
+              "hex": "0000000000000000000000000180000003307830003E851EB83F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 113728,
+          "length": 54
+        },
+        {
+          "offset": 6347360,
+          "length": 158
+        },
+        {
+          "literal": [
+            {
+              "hex": "04"
+            },
+            {
+              "text": "3local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.guardian_beacon_state\n  if not contextObject or not state or state.catchingUp or contextObject:getName():getString() ~= state.name then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance or distance <= 320 then return end\n\n  local value = PropertyValue:new()\n  value:fromObjectName(player:getName())\n"
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "FollowTargetName\"), value)\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_guardian_beacon_begin_travel\"), contextObject)\n  state.catchingUp = true\nend"
+            },
+            {
+              "hex": "00D6774E980000000000000001800000"
+            },
+            {
+              "text": ",SKILL_as_guardian_beacon_resume_follow_again"
+            }
+          ]
+        },
+        {
+          "offset": 23136,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E"
+            }
+          ]
+        },
+        {
+          "offset": 12677408,
+          "length": 50
+        },
+        {
+          "literal": [
+            {
+              "hex": "050000000000000000000000000000000180000003307830003E8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 372160,
+          "length": 45
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "offset": 1750048,
+          "length": 129
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 372160,
+          "length": 45
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "literal": [
+            {
+              "hex": "FF"
+            }
+          ]
+        },
+        {
+          "offset": 703776,
+          "length": 97
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E8000003F"
+            }
+          ]
+        },
+        {
+          "offset": 1315936,
+          "length": 103
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "8000101A"
+            },
+            {
+              "text": "local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n\nlocal function updateEnemyRetaliation(hunter, state)\n  local level, player = getLevel(), getPlayer()\n  if not level or not player then return end\n\n  local hunterName = hunter:getName()\n  local currentEnemy = ObjectName:new(\"CurrentEnemy\")\n  local v"
+            }
+          ]
+        },
+        {
+          "offset": 11469824,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunter:get(currentEnemy, value) then return end\n  local enemyName = value:asObjectName()\n  if enemyName == hunterName or enemyName == player:getName() then return end\n  local name = enemyName:getString()\n  local enemy = level:getByName(enemyName)\n  if not enemy or not enemy:get(ObjectName:new(\"Health\"), value) then return end\n  local health = value:asFloat()\n  if health <= 0 then return end\n\n  local record = state.retaliation\n  local newTarget = not record or record.target ~= name\n  if newTarget then\n    record = { target = name, health = health, ticks = 0 }\n    state.retaliation = record\n  end\n  local hit = newTarget or health < record.health\n  record.health = health\n\n  if not enemy:get(ObjectName:new(\"ObjectNameLastAffectedBy\"), value)\n      or value:asObjectName() ~= hunterName then\n    record.ticks = 0\n    return\n  end\n  if hit then record.ticks = 6 end\n  if record.ticks <= 0 then return end\n  record.ticks = record.ticks - 1\n  if not enemy:get(currentEnemy, value) or value:asObjectName() == hunterName then return end\n  value:fromObjectName(hunterName)\n  enemy:set(currentEnemy, value)\nend\n\nlocal function recallCompanion(companion, owner, state, health)\n  local sequences"
+            }
+          ]
+        },
+        {
+          "offset": 6596896,
+          "length": 52
+        },
+        {
+          "literal": [
+            {
+              "text": "deploy = ObjectName:new(\"SKILL_as_guardian_beacon_deploy\")\n  if sequences:getActionSequenceInstance(deploy, owner) then return end\n  state.recallHealth = health and health > 0 and health or nil\n  state.name = nil\n  sequences:"
+            }
+          ]
+        },
+        {
+          "offset": 6581984,
+          "length": 35
+        },
+        {
+          "literal": [
+            {
+              "text": "SKILL_as_guardian_beacon_dismiss\"), companion)\n  sequences:playActionSequence(deploy, owner)\nend\n\nlocal function recoverFromStall(companion, player, state, distance)\n  if distance <= 1200 then\n    state.stallOrigin = nil\n    state.stallTicks = 0\n    return\n  end\n\n  local v"
+            }
+          ]
+        },
+        {
+          "offset": 11469824,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "636F6D70616E696F6E3A"
+            }
+          ]
+        },
+        {
+          "offset": 6913728,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "text": "value) then return end\n  local position = value:asVector3()\n  if not state.stallOrigin or (position - state.stallOrigin):length() > 75 then\n    state.stallOrigin = Vector3:new(position.x, position.y, position.z)\n    state.stallTicks = 0\n    return\n  end\n\n  state.stallTicks = state.stallTicks + 1\n  if state.stallTicks < 16 or not companion:get(ObjectName:new(\"Health\"), value) then return end\n  local health = value:asFloat()\n  if health > 0 then recallCompanion(companion, player, state, health) end\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.guardian_beacon_state\n  if not contextObject or not state or contextObject:getName():getString() ~= state.name then return end\n  local marker = PropertyValue:new()"
+            }
+          ]
+        },
+        {
+          "offset": 6637632,
+          "length": 44
+        },
+        {
+          "literal": [
+            {
+              "text": "NameAsChild\"), marker)\n      or marker:asObjectName() ~= ObjectName:new(\"guardian_beacon_companion\") then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "hex": "3A"
+            }
+          ]
+        },
+        {
+          "offset": 6581984,
+          "length": 35
+        },
+        {
+          "literal": [
+            {
+              "text": "SKILL_as_guardian_beacon_resume_follow\"), contextObject)\n  if not state.catchingUp then\n    updateEnemyRetaliation(contextObject, state)\n    return\n  end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance then return end\n  if distance > 260 then\n    recoverFromStall(contextObject, player, state, distance)\n    return\n  end\n  state.stallOrigin = nil\n  state.stallTicks = 0\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_guardian_beacon_rearm_combat\"), contextObject)\n  state.catchingUp = false\nend"
+            },
+            {
+              "hex": "000000000000000000000000000180000003307830003E851EB83F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 52
+        },
+        {
+          "offset": 6347360,
+          "length": 158
+        },
+        {
+          "literal": [
+            {
+              "hex": "04"
+            },
+            {
+              "text": "3local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.guardian_beacon_state\n  if not contextObject or not state or state.catchingUp or contextObject:getName():getString() ~= state.name then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance or distance <= 320 then return end\n\n  local value = PropertyValue:new()\n  value:fromObjectName(player:getName())\n"
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "FollowTargetName\"), value)\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_guardian_beacon_begin_travel\"), contextObject)\n  state.catchingUp = true\nend"
+            },
+            {
+              "hex": "0000000000000000000000000180000003307830003E851EB83F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 113728,
+          "length": 54
+        },
+        {
+          "offset": 6347360,
+          "length": 158
+        },
+        {
+          "literal": [
+            {
+              "hex": "04"
+            },
+            {
+              "text": "3local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.guardian_beacon_state\n  if not contextObject or not state or state.catchingUp or contextObject:getName():getString() ~= state.name then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance or distance <= 320 then return end\n\n  local value = PropertyValue:new()\n  value:fromObjectName(player:getName())\n"
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "FollowTargetName\"), value)\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_guardian_beacon_begin_travel\"), contextObject)\n  state.catchingUp = true\nend"
+            },
+            {
+              "hex": "005FACF7760000000000000001800000"
+            },
+            {
+              "text": "%SKILL_as_guardian_beacon_rearm_comba"
+            }
+          ]
+        },
+        {
+          "offset": 4915104,
+          "length": 40
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E19"
+            }
+          ]
+        },
+        {
+          "offset": 4536000,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "hex": "06000000000000000000000000000000018000000330783000000000003F"
+            }
+          ]
+        },
+        {
+          "offset": 1268160,
+          "length": 187
+        },
+        {
+          "literal": [
+            {
+              "hex": "ED41"
+            }
+          ]
+        },
+        {
+          "offset": 7259232,
+          "length": 757
+        },
+        {
+          "offset": 4504032,
+          "length": 96
+        },
+        {
+          "offset": 229120,
+          "length": 60
+        },
+        {
+          "offset": 1351136,
+          "length": 77
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000000000000000000000018000"
+            }
+          ]
+        },
+        {
+          "offset": 5051520,
+          "length": 102
+        },
+        {
+          "offset": 229120,
+          "length": 60
+        },
+        {
+          "offset": 747520,
+          "length": 109
+        },
+        {
+          "offset": 4504032,
+          "length": 96
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000000000000180000003"
+            }
+          ]
+        },
+        {
+          "offset": 78240,
+          "length": 32
+        },
+        {
+          "offset": 6394336,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "07"
+            }
+          ]
+        },
+        {
+          "offset": 489824,
+          "length": 48
+        },
+        {
+          "literal": [
+            {
+              "hex": "0886607000000000000000018000001E"
+            },
+            {
+              "text": "SKILL_as_player_summon_"
+            }
+          ]
+        },
+        {
+          "offset": 4762912,
+          "length": 45
+        },
+        {
+          "offset": 2660000,
+          "length": 51
+        },
+        {
+          "literal": [
+            {
+              "hex": "0100000000000000000000000000000001800000033078300000"
+            }
+          ]
+        },
+        {
+          "offset": 239296,
+          "length": 107
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "800008A26C6F63616C2066756E6374696F6E2064697374616E636546726F6D506C617965722868756E7465722C20706C61796572290A20206C6F63616C20706F736974696F6E203D"
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n\nlocal function recallCompanion(companion, owner, state, health)\n  local sequences"
+            }
+          ]
+        },
+        {
+          "offset": 6596896,
+          "length": 52
+        },
+        {
+          "literal": [
+            {
+              "text": "deploy = ObjectName:new(\"SKILL_as_android_beacon_deploy\")\n  if sequences:getActionSequenceInstance(deploy, owner) then return end\n  state.recallHealth = health and health > 0 and health or nil\n  state.name = nil\n  sequences:"
+            }
+          ]
+        },
+        {
+          "offset": 6581984,
+          "length": 35
+        },
+        {
+          "literal": [
+            {
+              "text": "SKILL_as_android_beacon_dismiss\"), companion)\n  sequences:playActionSequence(deploy, owner)\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "level = getLevel()\n  if not level or not contextObject then return end\n  local sequences"
+            }
+          ]
+        },
+        {
+          "offset": 6596896,
+          "length": 52
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.android_beacon_state or {}\n  package.loaded.android_beacon_state = state\n  local hunter = state.name and"
+            }
+          ]
+        },
+        {
+          "offset": 1337440,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "text": "state.name))\n  local deploy = ObjectName:new(\"SKILL_as_android_beacon_deploy\")\n  local v"
+            }
+          ]
+        },
+        {
+          "offset": 11469824,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "text": "hunter and hunter:get(ObjectName:new(\"NameAsChild\"), value)\n      and value:asObjectName() == ObjectName:new(\"android_beacon_companion\") then\n"
+            }
+          ]
+        },
+        {
+          "offset": 14356320,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": "distance = player and distanceFromPlayer(hunter, player)\n    local health = hunter:get(ObjectName:new(\"Health\"), value) and value:asFloat()\n    if (health and health <= 0) or (distance and distance > 1200) then\n      recallCompanion(hunter, contextObject, state, health)\n      return\n    end\n    logInfo(\"Android Beacon: dismissing the active CREO Advanced Android\")\n    sequences:"
+            }
+          ]
+        },
+        {
+          "offset": 6581984,
+          "length": 35
+        },
+        {
+          "literal": [
+            {
+              "text": "SKILL_as_android_beacon_dismiss\"), hunter)\n    return\n  end\n  state.name = nil\n  if not sequences:getActionSequenceInstance(deploy, contextObject) then\n    logInfo(\"Android Beacon: deploying a CREO Advanced Android\")\n    sequences:playActionSequence(deploy, contextObject)\n  end\nend"
+            },
+            {
+              "hex": "0000F1A532D300000000000000018000001E"
+            },
+            {
+              "text": "SKILL_as_android_beacon_deploy"
+            }
+          ]
+        },
+        {
+          "offset": 2079680,
+          "length": 39
+        },
+        {
+          "offset": 1374592,
+          "length": 87
+        },
+        {
+          "offset": 2053472,
+          "length": 156
+        },
+        {
+          "literal": [
+            {
+              "hex": "58095D780000000000"
+            }
+          ]
+        },
+        {
+          "offset": 11175584,
+          "length": 236
+        },
+        {
+          "literal": [
+            {
+              "hex": "531B1ABD000000000000000180000013"
+            },
+            {
+              "text": "char_beacon_android"
+            },
+            {
+              "hex": "00"
+            }
+          ]
+        },
+        {
+          "offset": 11129984,
+          "length": 40
+        },
+        {
+          "literal": [
+            {
+              "hex": "4A8C103200000000000000018000001C"
+            },
+            {
+              "text": "SPAWN_as_android_beacon_init"
+            },
+            {
+              "hex": "00"
+            }
+          ]
+        },
+        {
+          "offset": 661888,
+          "length": 71
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E99"
+            }
+          ]
+        },
+        {
+          "offset": 1726688,
+          "length": 166
+        },
+        {
+          "offset": 11178400,
+          "length": 73
+        },
+        {
+          "literal": [
+            {
+              "hex": "4A8C103200000000000000018000001C"
+            },
+            {
+              "text": "SPAWN_as_android_beacon_ini"
+            }
+          ]
+        },
+        {
+          "offset": 4651904,
+          "length": 37
+        },
+        {
+          "offset": 3874240,
+          "length": 51
+        },
+        {
+          "literal": [
+            {
+              "hex": "110000000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 7072,
+          "length": 109
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "E4F79DBF00000000000000018000000B4E616D6541734368696C64000DC5549941000000000000000180000018"
+            },
+            {
+              "text": "android_beacon_companion"
+            },
+            {
+              "hex": "000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 39
+        },
+        {
+          "literal": [
+            {
+              "hex": "000000000000000000000001800000033078300000"
+            }
+          ]
+        },
+        {
+          "offset": 239296,
+          "length": 107
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "800002CE"
+            }
+          ]
+        },
+        {
+          "offset": 6748384,
+          "length": 75
+        },
+        {
+          "literal": [
+            {
+              "text": " return end\n  local state = package.loaded.android_beacon_state or {}\n  package.loaded.android_beacon_state = state\n  state.name = contextObject:getName():getString()\n  logInfo(\"Android Beacon: registered \" .. state.name)\n  if state.recallHealth then\n    local health = PropertyValue:new(state.recallHealth)\n  "
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "Health\"), health)\n    state.recallHealth = nil\n  end\n  state.retaliation = nil\n  state.catchingUp = false\n  state.stallOrigin = nil\n  state.stallTicks = 0\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_android_beacon_resume_follow\"), contextObject)\nend"
+            },
+            {
+              "hex": "000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 7072,
+          "length": 109
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000000000000180000003"
+            }
+          ]
+        },
+        {
+          "offset": 78240,
+          "length": 32
+        },
+        {
+          "offset": 9453536,
+          "length": 109
+        },
+        {
+          "offset": 1258240,
+          "length": 180
+        },
+        {
+          "literal": [
+            {
+              "hex": "ED41"
+            }
+          ]
+        },
+        {
+          "offset": 7259232,
+          "length": 761
+        },
+        {
+          "literal": [
+            {
+              "hex": "00"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 126
+        },
+        {
+          "literal": [
+            {
+              "hex": "020000000000000000000000018000000330"
+            }
+          ]
+        },
+        {
+          "offset": 10223552,
+          "length": 47
+        },
+        {
+          "offset": 394976,
+          "length": 65
+        },
+        {
+          "literal": [
+            {
+              "hex": "00"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "literal": [
+            {
+              "hex": "5590"
+            }
+          ]
+        },
+        {
+          "offset": 12453280,
+          "length": 38
+        },
+        {
+          "offset": 49760,
+          "length": 157
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "81"
+            }
+          ]
+        },
+        {
+          "offset": 6611904,
+          "length": 80
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 7072,
+          "length": 109
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "offset": 9022176,
+          "length": 97
+        },
+        {
+          "offset": 13600,
+          "length": 96
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "offset": 2468192,
+          "length": 109
+        },
+        {
+          "offset": 60864,
+          "length": 96
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "8AB785D600000000000000018000000B466F6C6C6F775370656564000344160000000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 39
+        },
+        {
+          "literal": [
+            {
+              "hex": "000000000000000000000001"
+            }
+          ]
+        },
+        {
+          "offset": 22208,
+          "length": 104
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "offset": 7519840,
+          "length": 33
+        },
+        {
+          "offset": 9931936,
+          "length": 72
+        },
+        {
+          "offset": 60864,
+          "length": 96
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "offset": 1750048,
+          "length": 129
+        },
+        {
+          "offset": 60864,
+          "length": 96
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "AE0E137200000000000000018000000A416374"
+            }
+          ]
+        },
+        {
+          "offset": 3608352,
+          "length": 62
+        },
+        {
+          "literal": [
+            {
+              "hex": "000000000000000000000001"
+            }
+          ]
+        },
+        {
+          "offset": 22208,
+          "length": 104
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "offset": 12256320,
+          "length": 113
+        },
+        {
+          "offset": 4074688,
+          "length": 144
+        },
+        {
+          "offset": 1351136,
+          "length": 77
+        },
+        {
+          "literal": [
+            {
+              "hex": "FA7D969E00000000000000018000001F"
+            },
+            {
+              "text": "SKILL_as_android_beacon_dismiss"
+            }
+          ]
+        },
+        {
+          "offset": 2528,
+          "length": 88
+        },
+        {
+          "literal": [
+            {
+              "hex": "0100000000B14EB6BA0000000000000001800000074465737061776E00000000003F"
+            }
+          ]
+        },
+        {
+          "offset": 1876000,
+          "length": 143
+        },
+        {
+          "literal": [
+            {
+              "hex": "06115DDC0000000000000001800000"
+            },
+            {
+              "text": "$SKILL_as_android_beacon_begin_trav"
+            }
+          ]
+        },
+        {
+          "offset": 180320,
+          "length": 38
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E19"
+            }
+          ]
+        },
+        {
+          "offset": 4536000,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "hex": "020000000000000000000000000000000180000003307830000000"
+            }
+          ]
+        },
+        {
+          "offset": 3872,
+          "length": 94
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "FF"
+            }
+          ]
+        },
+        {
+          "offset": 703776,
+          "length": 193
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000000000000180000003"
+            }
+          ]
+        },
+        {
+          "offset": 78240,
+          "length": 32
+        },
+        {
+          "offset": 723200,
+          "length": 77
+        },
+        {
+          "literal": [
+            {
+              "hex": "10B36B770000000000000001800000"
+            },
+            {
+              "text": "%SKILL_as_android_beacon_resume_follow"
+            }
+          ]
+        },
+        {
+          "offset": 7158528,
+          "length": 40
+        },
+        {
+          "offset": 12677408,
+          "length": 50
+        },
+        {
+          "literal": [
+            {
+              "hex": "050000000000000000000000000000000180000003307830003E8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 372160,
+          "length": 45
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "offset": 1750048,
+          "length": 129
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 372160,
+          "length": 45
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "literal": [
+            {
+              "hex": "FF"
+            }
+          ]
+        },
+        {
+          "offset": 703776,
+          "length": 97
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E8000003F"
+            }
+          ]
+        },
+        {
+          "offset": 1315936,
+          "length": 103
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "8000101A"
+            },
+            {
+              "text": "local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n\nlocal function updateEnemyRetaliation(hunter, state)\n  local level, player = getLevel(), getPlayer()\n  if not level or not player then return end\n\n  local hunterName = hunter:getName()\n  local currentEnemy = ObjectName:new(\"CurrentEnemy\")\n  local v"
+            }
+          ]
+        },
+        {
+          "offset": 11469824,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunter:get(currentEnemy, value) then return end\n  local enemyName = value:asObjectName()\n  if enemyName == hunterName or enemyName == player:getName() then return end\n  local name = enemyName:getString()\n  local enemy = level:getByName(enemyName)\n  if not enemy or not enemy:get(ObjectName:new(\"Health\"), value) then return end\n  local health = value:asFloat()\n  if health <= 0 then return end\n\n  local record = state.retaliation\n  local newTarget = not record or record.target ~= name\n  if newTarget then\n    record = { target = name, health = health, ticks = 0 }\n    state.retaliation = record\n  end\n  local hit = newTarget or health < record.health\n  record.health = health\n\n  if not enemy:get(ObjectName:new(\"ObjectNameLastAffectedBy\"), value)\n      or value:asObjectName() ~= hunterName then\n    record.ticks = 0\n    return\n  end\n  if hit then record.ticks = 6 end\n  if record.ticks <= 0 then return end\n  record.ticks = record.ticks - 1\n  if not enemy:get(currentEnemy, value) or value:asObjectName() == hunterName then return end\n  value:fromObjectName(hunterName)\n  enemy:set(currentEnemy, value)\nend\n\nlocal function recallCompanion(companion, owner, state, health)\n  local sequences"
+            }
+          ]
+        },
+        {
+          "offset": 6596896,
+          "length": 52
+        },
+        {
+          "literal": [
+            {
+              "text": "deploy = ObjectName:new(\"SKILL_as_android_beacon_deploy\")\n  if sequences:getActionSequenceInstance(deploy, owner) then return end\n  state.recallHealth = health and health > 0 and health or nil\n  state.name = nil\n  sequences:"
+            }
+          ]
+        },
+        {
+          "offset": 6581984,
+          "length": 35
+        },
+        {
+          "literal": [
+            {
+              "text": "SKILL_as_android_beacon_dismiss\"), companion)\n  sequences:playActionSequence(deploy, owner)\nend\n\nlocal function recoverFromStall(companion, player, state, distance)\n  if distance <= 1200 then\n    state.stallOrigin = nil\n    state.stallTicks = 0\n    return\n  end\n\n  local v"
+            }
+          ]
+        },
+        {
+          "offset": 11469824,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "636F6D70616E696F6E3A"
+            }
+          ]
+        },
+        {
+          "offset": 6913728,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "text": "value) then return end\n  local position = value:asVector3()\n  if not state.stallOrigin or (position - state.stallOrigin):length() > 75 then\n    state.stallOrigin = Vector3:new(position.x, position.y, position.z)\n    state.stallTicks = 0\n    return\n  end\n\n  state.stallTicks = state.stallTicks + 1\n  if state.stallTicks < 16 or not companion:get(ObjectName:new(\"Health\"), value) then return end\n  local health = value:asFloat()\n  if health > 0 then recallCompanion(companion, player, state, health) end\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.android_beacon_state\n  if not contextObject or not state or contextObject:getName():getString() ~= state.name then return end\n  local marker = PropertyValue:new()"
+            }
+          ]
+        },
+        {
+          "offset": 6637632,
+          "length": 44
+        },
+        {
+          "literal": [
+            {
+              "text": "NameAsChild\"), marker)\n      or marker:asObjectName() ~= ObjectName:new(\"android_beacon_companion\") then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "hex": "3A"
+            }
+          ]
+        },
+        {
+          "offset": 6581984,
+          "length": 35
+        },
+        {
+          "literal": [
+            {
+              "text": "SKILL_as_android_beacon_resume_follow_again\"), contextObject)\n  if not state.catchingUp then\n    updateEnemyRetaliation(contextObject, state)\n    return\n  end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance then return end\n  if distance > 260 then\n    recoverFromStall(contextObject, player, state, distance)\n    return\n  end\n  state.stallOrigin = nil\n  state.stallTicks = 0\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_android_beacon_rearm_combat\"), contextObject)\n  state.catchingUp = false\nend"
+            },
+            {
+              "hex": "000000000000000000000000000180000003307830003E851EB83F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 52
+        },
+        {
+          "offset": 6347360,
+          "length": 158
+        },
+        {
+          "literal": [
+            {
+              "hex": "04"
+            },
+            {
+              "text": "1local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.android_beacon_state\n  if not contextObject or not state or state.catchingUp or contextObject:getName():getString() ~= state.name then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance or distance <= 320 then return end\n\n  local value = PropertyValue:new()\n  value:fromObjectName(player:getName())\n"
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "FollowTargetName\"), value)\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_android_beacon_begin_travel\"), contextObject)\n  state.catchingUp = true\nend"
+            },
+            {
+              "hex": "00000000000000000000000000000180000003307830003E851EB83F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 113728,
+          "length": 54
+        },
+        {
+          "offset": 6347360,
+          "length": 158
+        },
+        {
+          "literal": [
+            {
+              "hex": "04"
+            },
+            {
+              "text": "1local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.android_beacon_state\n  if not contextObject or not state or state.catchingUp or contextObject:getName():getString() ~= state.name then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance or distance <= 320 then return end\n\n  local value = PropertyValue:new()\n  value:fromObjectName(player:getName())\n"
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "FollowTargetName\"), value)\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_android_beacon_begin_travel\"), contextObject)\n  state.catchingUp = true\nend"
+            },
+            {
+              "hex": "000000334AD5B80000000000000001800000"
+            },
+            {
+              "text": "+SKILL_as_android_beacon_resume_follow_agai"
+            }
+          ]
+        },
+        {
+          "offset": 1386176,
+          "length": 39
+        },
+        {
+          "offset": 12677408,
+          "length": 50
+        },
+        {
+          "literal": [
+            {
+              "hex": "050000000000000000000000000000000180000003307830003E8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 372160,
+          "length": 45
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "offset": 1750048,
+          "length": 129
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E8000003F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 372160,
+          "length": 45
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 34080,
+          "length": 151
+        },
+        {
+          "literal": [
+            {
+              "hex": "FF"
+            }
+          ]
+        },
+        {
+          "offset": 703776,
+          "length": 97
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E8000003F"
+            }
+          ]
+        },
+        {
+          "offset": 1315936,
+          "length": 103
+        },
+        {
+          "offset": 75168,
+          "length": 60
+        },
+        {
+          "literal": [
+            {
+              "hex": "80001014"
+            },
+            {
+              "text": "local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n\nlocal function updateEnemyRetaliation(hunter, state)\n  local level, player = getLevel(), getPlayer()\n  if not level or not player then return end\n\n  local hunterName = hunter:getName()\n  local currentEnemy = ObjectName:new(\"CurrentEnemy\")\n  local v"
+            }
+          ]
+        },
+        {
+          "offset": 11469824,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunter:get(currentEnemy, value) then return end\n  local enemyName = value:asObjectName()\n  if enemyName == hunterName or enemyName == player:getName() then return end\n  local name = enemyName:getString()\n  local enemy = level:getByName(enemyName)\n  if not enemy or not enemy:get(ObjectName:new(\"Health\"), value) then return end\n  local health = value:asFloat()\n  if health <= 0 then return end\n\n  local record = state.retaliation\n  local newTarget = not record or record.target ~= name\n  if newTarget then\n    record = { target = name, health = health, ticks = 0 }\n    state.retaliation = record\n  end\n  local hit = newTarget or health < record.health\n  record.health = health\n\n  if not enemy:get(ObjectName:new(\"ObjectNameLastAffectedBy\"), value)\n      or value:asObjectName() ~= hunterName then\n    record.ticks = 0\n    return\n  end\n  if hit then record.ticks = 6 end\n  if record.ticks <= 0 then return end\n  record.ticks = record.ticks - 1\n  if not enemy:get(currentEnemy, value) or value:asObjectName() == hunterName then return end\n  value:fromObjectName(hunterName)\n  enemy:set(currentEnemy, value)\nend\n\nlocal function recallCompanion(companion, owner, state, health)\n  local sequences"
+            }
+          ]
+        },
+        {
+          "offset": 6596896,
+          "length": 52
+        },
+        {
+          "literal": [
+            {
+              "text": "deploy = ObjectName:new(\"SKILL_as_android_beacon_deploy\")\n  if sequences:getActionSequenceInstance(deploy, owner) then return end\n  state.recallHealth = health and health > 0 and health or nil\n  state.name = nil\n  sequences:"
+            }
+          ]
+        },
+        {
+          "offset": 6581984,
+          "length": 35
+        },
+        {
+          "literal": [
+            {
+              "text": "SKILL_as_android_beacon_dismiss\"), companion)\n  sequences:playActionSequence(deploy, owner)\nend\n\nlocal function recoverFromStall(companion, player, state, distance)\n  if distance <= 1200 then\n    state.stallOrigin = nil\n    state.stallTicks = 0\n    return\n  end\n\n  local v"
+            }
+          ]
+        },
+        {
+          "offset": 11469824,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "636F6D70616E696F6E3A"
+            }
+          ]
+        },
+        {
+          "offset": 6913728,
+          "length": 32
+        },
+        {
+          "literal": [
+            {
+              "text": "value) then return end\n  local position = value:asVector3()\n  if not state.stallOrigin or (position - state.stallOrigin):length() > 75 then\n    state.stallOrigin = Vector3:new(position.x, position.y, position.z)\n    state.stallTicks = 0\n    return\n  end\n\n  state.stallTicks = state.stallTicks + 1\n  if state.stallTicks < 16 or not companion:get(ObjectName:new(\"Health\"), value) then return end\n  local health = value:asFloat()\n  if health > 0 then recallCompanion(companion, player, state, health) end\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.android_beacon_state\n  if not contextObject or not state or contextObject:getName():getString() ~= state.name then return end\n  local marker = PropertyValue:new()"
+            }
+          ]
+        },
+        {
+          "offset": 6637632,
+          "length": 44
+        },
+        {
+          "literal": [
+            {
+              "text": "NameAsChild\"), marker)\n      or marker:asObjectName() ~= ObjectName:new(\"android_beacon_companion\") then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "hex": "3A"
+            }
+          ]
+        },
+        {
+          "offset": 6581984,
+          "length": 35
+        },
+        {
+          "literal": [
+            {
+              "text": "SKILL_as_android_beacon_resume_follow\"), contextObject)\n  if not state.catchingUp then\n    updateEnemyRetaliation(contextObject, state)\n    return\n  end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance then return end\n  if distance > 260 then\n    recoverFromStall(contextObject, player, state, distance)\n    return\n  end\n  state.stallOrigin = nil\n  state.stallTicks = 0\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_android_beacon_rearm_combat\"), contextObject)\n  state.catchingUp = false\nend"
+            },
+            {
+              "hex": "00000000000000000000000180000003307830003E851EB83F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 3296,
+          "length": 52
+        },
+        {
+          "offset": 6347360,
+          "length": 158
+        },
+        {
+          "literal": [
+            {
+              "hex": "04"
+            },
+            {
+              "text": "1local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.android_beacon_state\n  if not contextObject or not state or state.catchingUp or contextObject:getName():getString() ~= state.name then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance or distance <= 320 then return end\n\n  local value = PropertyValue:new()\n  value:fromObjectName(player:getName())\n"
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "FollowTargetName\"), value)\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_android_beacon_begin_travel\"), contextObject)\n  state.catchingUp = true\nend"
+            },
+            {
+              "hex": "00000000000000000000000000000180000003307830003E851EB83F80"
+            }
+          ]
+        },
+        {
+          "offset": 2637664,
+          "length": 117
+        },
+        {
+          "offset": 113728,
+          "length": 54
+        },
+        {
+          "offset": 6347360,
+          "length": 158
+        },
+        {
+          "literal": [
+            {
+              "hex": "04"
+            },
+            {
+              "text": "1local function distanceFromPlayer(hunter, player)\n  local position ="
+            }
+          ]
+        },
+        {
+          "offset": 14359712,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "hunterPosition, playerPosition = PropertyValue:new(), PropertyValue:new()\n  if not hunter:get(position, hunterPosition) or not player:get(position, playerPosition) then return end\n  return (hunterPosition:asVector3() - playerPosition:asVector3()):length()\nend\n"
+            }
+          ]
+        },
+        {
+          "offset": 11378112,
+          "length": 57
+        },
+        {
+          "literal": [
+            {
+              "text": "state = package.loaded.android_beacon_state\n  if not contextObject or not state or state.catchingUp or contextObject:getName():getString() ~= state.name then return end\n "
+            }
+          ]
+        },
+        {
+          "offset": 7294720,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "text": "return end\n  local distance = distanceFromPlayer(contextObject, player)\n  if not distance or distance <= 320 then return end\n\n  local value = PropertyValue:new()\n  value:fromObjectName(player:getName())\n"
+            }
+          ]
+        },
+        {
+          "offset": 11470752,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "text": "FollowTargetName\"), value)\n "
+            }
+          ]
+        },
+        {
+          "offset": 6636896,
+          "length": 41
+        },
+        {
+          "literal": [
+            {
+              "text": ":playActionSequence(\n    ObjectName:new(\"SKILL_as_android_beacon_begin_travel\"), contextObject)\n  state.catchingUp = true\nend"
+            },
+            {
+              "hex": "0000005854F8560000000000000001800000"
+            },
+            {
+              "text": "$SKILL_as_android_beacon_rearm_comba"
+            }
+          ]
+        },
+        {
+          "offset": 4651904,
+          "length": 37
+        },
+        {
+          "literal": [
+            {
+              "hex": "3E19"
+            }
+          ]
+        },
+        {
+          "offset": 4536000,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "hex": "06000000000000000000000000000000018000000330783000000000003F"
+            }
+          ]
+        },
+        {
+          "offset": 1268160,
+          "length": 187
+        },
+        {
+          "literal": [
+            {
+              "hex": "ED41"
+            }
+          ]
+        },
+        {
+          "offset": 7259232,
+          "length": 757
+        },
+        {
+          "offset": 4504032,
+          "length": 96
+        },
+        {
+          "offset": 229120,
+          "length": 60
+        },
+        {
+          "offset": 1351136,
+          "length": 77
+        },
+        {
+          "literal": [
+            {
+              "hex": "0000000000000000000000018000"
+            }
+          ]
+        },
+        {
+          "offset": 5051520,
+          "length": 102
+        },
+        {
+          "offset": 229120,
+          "length": 60
+        },
+        {
+          "offset": 747520,
+          "length": 109
+        },
+        {
+          "offset": 4504032,
+          "length": 96
+        },
+        {
+          "literal": [
+            {
+              "hex": "00000000000000000000000180000003"
+            }
+          ]
+        },
+        {
+          "offset": 78240,
+          "length": 32
+        },
+        {
+          "offset": 6394336,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "07"
+            }
+          ]
+        },
+        {
+          "offset": 489824,
+          "length": 48
+        },
+        {
+          "literal": [
+            {
+              "hex": "AB59A0C100000000000000018000002A534B494C4C5F61"
+            }
+          ]
+        },
+        {
+          "offset": 11178496,
+          "length": 3229516
+        }
+      ]
+    },
+    {
+      "record": 3740,
+      "size": 442688,
+      "headerChecksum": 251,
+      "edits": [
+        {
+          "literal": [
+            {
+              "hex": "FC89C5A394CFCD6700000000000000000000000028C106000000054B96046994"
+            }
+          ]
+        },
+        {
+          "offset": 32,
+          "length": 5235
+        },
+        {
+          "literal": [
+            {
+              "hex": "03"
+            }
+          ]
+        },
+        {
+          "offset": 58912,
+          "length": 87
+        },
+        {
+          "literal": [
+            {
+              "hex": "03000000073F8000003F800000000000001E8146DF0000000000000001800000186974656D5F64726F6E655F677561726469616E5F756E6974A673B83500000000000000018000000C4C6F6F74547970654974656D1E8146DF000000000000000180000018"
+            },
+            {
+              "text": "item_drone_guardian_unit"
+            },
+            {
+              "hex": "00000001000000013F8000003F8000000000000040DC47110000000000000001800000186974656D5F64726F6E655F616E64726F69645F6D656C6565A673B83500000000000000018000000C4C6F6F74547970654974656D40DC4711000000000000000180000018"
+            },
+            {
+              "text": "item_drone_android_melee"
+            },
+            {
+              "hex": "00000001000000013F8000003F800000000000009604699A"
+            }
+          ]
+        },
+        {
+          "offset": 5376,
+          "length": 437056
+        }
+      ]
+    },
+    {
+      "record": 12040,
+      "size": 3829148,
+      "headerChecksum": 251,
+      "edits": [
+        {
+          "literal": [
+            {
+              "hex": "FC89C5A3B9C51125000000000000000000000000846D3A000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 32,
+          "length": 74155
+        },
+        {
+          "literal": [
+            {
+              "hex": "C6003A291B00000000000000018000001449445F43"
+            }
+          ]
+        },
+        {
+          "offset": 74208,
+          "length": 28689
+        },
+        {
+          "literal": [
+            {
+              "hex": "84B4220000000000000001800000"
+            },
+            {
+              "text": "#ITEM_DRONE_ANDROID_MELEE_SHORT_DESC"
+            },
+            {
+              "hex": "004384B4220000000000000001800000"
+            },
+            {
+              "text": "#ITEM_DRONE_ANDROID_MELEE_SHORT_D"
+            }
+          ]
+        },
+        {
+          "offset": 252384,
+          "length": 43
+        },
+        {
+          "literal": [
+            {
+              "hex": "14"
+            },
+            {
+              "text": "Humanoid melee ally."
+            }
+          ]
+        },
+        {
+          "offset": 248000,
+          "length": 77
+        },
+        {
+          "literal": [
+            {
+              "hex": "31302D32325431363A3037"
+            }
+          ]
+        },
+        {
+          "offset": 250848,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "439D5B30000000000000000180000017"
+            },
+            {
+              "text": "ID_CREDITS_104_NAME_001"
+            },
+            {
+              "hex": "00439D5B30000000000000000180000017"
+            },
+            {
+              "text": "ID_CREDITS_104_N"
+            }
+          ]
+        },
+        {
+          "offset": 74432,
+          "length": 47
+        },
+        {
+          "literal": [
+            {
+              "hex": "00"
+            }
+          ]
+        },
+        {
+          "offset": 76992,
+          "length": 44
+        },
+        {
+          "literal": [
+            {
+              "hex": "439D5B31000000000000000180000017"
+            },
+            {
+              "text": "ID_CREDITS_104_NAME_002"
+            },
+            {
+              "hex": "00439D5B31000000000000000180000017"
+            },
+            {
+              "text": "ID_CREDITS_104_N"
+            }
+          ]
+        },
+        {
+          "offset": 127488,
+          "length": 92
+        },
+        {
+          "offset": 103264,
+          "length": 40
+        },
+        {
+          "offset": 103264,
+          "length": 42536
+        },
+        {
+          "literal": [
+            {
+              "hex": "905B8D1900000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_ANDROID_MELEE_NAME"
+            },
+            {
+              "hex": "000000905B8D1900000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_ANDROID_MELEE"
+            }
+          ]
+        },
+        {
+          "offset": 315136,
+          "length": 47
+        },
+        {
+          "literal": [
+            {
+              "hex": "0E416E64726F69642042656163"
+            }
+          ]
+        },
+        {
+          "offset": 1292544,
+          "length": 55
+        },
+        {
+          "literal": [
+            {
+              "text": "8-12-11T15:04:24"
+            },
+            {
+              "hex": "0080000013"
+            },
+            {
+              "text": "2019-10-22T16:07"
+            }
+          ]
+        },
+        {
+          "offset": 250848,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "924698F100000000000000018000001749445F4352454449"
+            }
+          ]
+        },
+        {
+          "offset": 145824,
+          "length": 5893
+        },
+        {
+          "literal": [
+            {
+              "hex": "0A268B00000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_GUARDIAN_UNIT_NAME"
+            },
+            {
+              "hex": "000000A40A268B00000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_GUARDIAN_UNIT"
+            }
+          ]
+        },
+        {
+          "offset": 315136,
+          "length": 47
+        },
+        {
+          "literal": [
+            {
+              "hex": "0F477561726469616E20426561636F6E00"
+            }
+          ]
+        },
+        {
+          "offset": 248000,
+          "length": 77
+        },
+        {
+          "literal": [
+            {
+              "hex": "31302D32325431363A3037"
+            }
+          ]
+        },
+        {
+          "offset": 250848,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "A4F127F800000000000000018000001749445F435245444954535F30"
+            }
+          ]
+        },
+        {
+          "offset": 151744,
+          "length": 29196
+        },
+        {
+          "literal": [
+            {
+              "hex": "C115A51F00000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_ANDROID_MELEE_DESC"
+            },
+            {
+              "hex": "000000C115A51F00000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_ANDROID_MELEE"
+            }
+          ]
+        },
+        {
+          "offset": 249664,
+          "length": 47
+        },
+        {
+          "literal": [
+            {
+              "text": "hHumanoid melee ally. Use again nearby to dismiss or from afar to recall. Recalls automatically if stuck."
+            }
+          ]
+        },
+        {
+          "offset": 248000,
+          "length": 77
+        },
+        {
+          "literal": [
+            {
+              "hex": "31302D32325431363A3037"
+            }
+          ]
+        },
+        {
+          "offset": 250848,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "C225B871000000000000000180000017"
+            },
+            {
+              "text": "ID_CREDITS_125_NAME_001"
+            },
+            {
+              "hex": "00C225B871000000000000000180000017"
+            },
+            {
+              "text": "ID_CREDITS_125_N"
+            }
+          ]
+        },
+        {
+          "offset": 74432,
+          "length": 47
+        },
+        {
+          "literal": [
+            {
+              "hex": "00"
+            }
+          ]
+        },
+        {
+          "offset": 76992,
+          "length": 44
+        },
+        {
+          "literal": [
+            {
+              "hex": "C225B872000000000000000180000017"
+            },
+            {
+              "text": "ID_CREDITS_125_NAME_002"
+            },
+            {
+              "hex": "00C225B872000000000000000180000017"
+            },
+            {
+              "text": "ID_CREDITS_125_N"
+            }
+          ]
+        },
+        {
+          "offset": 127488,
+          "length": 92
+        },
+        {
+          "literal": [
+            {
+              "hex": "C225B873000000000000000180000017"
+            },
+            {
+              "text": "ID_CREDITS_125_NAME_003"
+            },
+            {
+              "hex": "00C225B873000000000000000180000017"
+            },
+            {
+              "text": "ID_CREDITS_125_N"
+            }
+          ]
+        },
+        {
+          "offset": 103296,
+          "length": 104
+        },
+        {
+          "literal": [
+            {
+              "hex": "C35AF0E000000000000000018000001449445F435245444954535F30"
+            }
+          ]
+        },
+        {
+          "offset": 181472,
+          "length": 1713
+        },
+        {
+          "literal": [
+            {
+              "hex": "58B6FA00000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_HUNTER_BEACON_NAME"
+            },
+            {
+              "hex": "000000CC58B6FA00000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_HUNTER_BEACON"
+            }
+          ]
+        },
+        {
+          "offset": 315136,
+          "length": 47
+        },
+        {
+          "literal": [
+            {
+              "hex": "15"
+            },
+            {
+              "text": "Retired Hunter Beaco"
+            }
+          ]
+        },
+        {
+          "offset": 1175840,
+          "length": 81
+        },
+        {
+          "literal": [
+            {
+              "hex": "31302D32325431363A3037"
+            }
+          ]
+        },
+        {
+          "offset": 250848,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "CC9F1C2300000000000000018000001449445F435245444954535F3033365F5449544C45CC9F1C23000000000000000180000014"
+            },
+            {
+              "text": "ID_CREDITS_036_T"
+            }
+          ]
+        },
+        {
+          "offset": 102752,
+          "length": 43
+        },
+        {
+          "literal": [
+            {
+              "hex": "3B"
+            }
+          ]
+        },
+        {
+          "offset": 183296,
+          "length": 1112
+        },
+        {
+          "literal": [
+            {
+              "hex": "CFEFFC830000000000000001800000"
+            },
+            {
+              "text": "#ITEM_DRONE_HUNTER_BEACON_SHORT_DESC"
+            },
+            {
+              "hex": "00CFEFFC830000000000000001800000"
+            },
+            {
+              "text": "#ITEM_DRONE_HUNTER_BEACON_SHORT_D"
+            }
+          ]
+        },
+        {
+          "offset": 252384,
+          "length": 43
+        },
+        {
+          "literal": [
+            {
+              "hex": "0F52657469726564206D6F6475"
+            }
+          ]
+        },
+        {
+          "offset": 976608,
+          "length": 81
+        },
+        {
+          "literal": [
+            {
+              "hex": "31302D32325431363A3037"
+            }
+          ]
+        },
+        {
+          "offset": 250848,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "D0E1B06000000000000000018000001449445F435245444954535F3032325F5449544C45D0E1B060000000000000000180000014"
+            },
+            {
+              "text": "ID_CREDITS_022_T"
+            }
+          ]
+        },
+        {
+          "offset": 142528,
+          "length": 44
+        },
+        {
+          "literal": [
+            {
+              "text": "Production Direc"
+            }
+          ]
+        },
+        {
+          "offset": 111584,
+          "length": 48
+        },
+        {
+          "literal": [
+            {
+              "hex": "D0E4FE7500000000000000018000001749445F4352454449"
+            }
+          ]
+        },
+        {
+          "offset": 184608,
+          "length": 1789
+        },
+        {
+          "literal": [
+            {
+              "hex": "C43E9100000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_GUARDIAN_UNIT_DESC"
+            },
+            {
+              "hex": "000000D4C43E9100000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_GUARDIAN_UNIT"
+            }
+          ]
+        },
+        {
+          "offset": 249664,
+          "length": 47
+        },
+        {
+          "literal": [
+            {
+              "text": "}Four-legged ally with leaps and missiles. Use again nearby to dismiss or from afar to recall. Recalls automatically if stuck"
+            }
+          ]
+        },
+        {
+          "offset": 325056,
+          "length": 81
+        },
+        {
+          "literal": [
+            {
+              "hex": "31302D32325431363A3037"
+            }
+          ]
+        },
+        {
+          "offset": 250848,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "D4D04778000000000000000180000017"
+            },
+            {
+              "text": "ID_CREDITS_052_NAME_"
+            }
+          ]
+        },
+        {
+          "offset": 186432,
+          "length": 12724
+        },
+        {
+          "literal": [
+            {
+              "hex": "F9DC02940000000000000001800000"
+            },
+            {
+              "text": "#ITEM_DRONE_GUARDIAN_UNIT_SHORT_DESC"
+            },
+            {
+              "hex": "00F9DC02940000000000000001800000"
+            },
+            {
+              "text": "#ITEM_DRONE_GUARDIAN_UNIT_SHORT_D"
+            }
+          ]
+        },
+        {
+          "offset": 252384,
+          "length": 43
+        },
+        {
+          "literal": [
+            {
+              "text": ")Four-legged ally with leaps and missiles"
+            }
+          ]
+        },
+        {
+          "offset": 325056,
+          "length": 81
+        },
+        {
+          "literal": [
+            {
+              "hex": "31302D32325431363A3037"
+            }
+          ]
+        },
+        {
+          "offset": 250848,
+          "length": 36
+        },
+        {
+          "literal": [
+            {
+              "hex": "FAB6C1DF00000000000000018000001449445F435245444954535F3032315F5449544C45FAB6C1DF000000000000000180000014"
+            },
+            {
+              "text": "ID_CREDITS_021_T"
+            }
+          ]
+        },
+        {
+          "offset": 130656,
+          "length": 44
+        },
+        {
+          "literal": [
+            {
+              "hex": "50726F64756374696F6E0000"
+            }
+          ]
+        },
+        {
+          "offset": 76992,
+          "length": 44
+        },
+        {
+          "literal": [
+            {
+              "hex": "FBDCD16D000000000000000180000017"
+            },
+            {
+              "text": "ID_CREDITS_008_NAME_"
+            }
+          ]
+        },
+        {
+          "offset": 199360,
+          "length": 1984
+        },
+        {
+          "literal": [
+            {
+              "hex": "FD12CF0000000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_HUNTER_BEACON_DESC"
+            },
+            {
+              "hex": "000000FD12CF0000000000000000018000001D"
+            },
+            {
+              "text": "ITEM_DRONE_HUNTER_BEACON"
+            }
+          ]
+        },
+        {
+          "offset": 249664,
+          "length": 47
+        },
+        {
+          "literal": [
+            {
+              "text": "'Use once to remove this retired modu"
+            }
+          ]
+        },
+        {
+          "offset": 976608,
+          "length": 81
+        },
+        {
+          "literal": [
+            {
+              "hex": "31302D32325431363A3037"
+            }
+          ]
+        },
+        {
+          "offset": 250848,
+          "length": 36
+        },
+        {
+          "offset": 201344,
+          "length": 3625032
+        }
+      ]
+    },
+    {
+      "record": 8168,
+      "size": 133134,
+      "headerChecksum": 251,
+      "edits": [
+        {
+          "literal": [
+            {
+              "hex": "FC89C5A3EB5A59E2000000000000000000000000F60702000000000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 32,
+          "length": 63
+        },
+        {
+          "literal": [
+            {
+              "hex": "A6"
+            }
+          ]
+        },
+        {
+          "offset": 96,
+          "length": 11916
+        },
+        {
+          "literal": [
+            {
+              "hex": "F9B9A68C000000000000000180000015"
+            },
+            {
+              "text": "stats_beacon_guardian"
+            },
+            {
+              "hex": "0000"
+            }
+          ]
+        },
+        {
+          "offset": 33376,
+          "length": 43
+        },
+        {
+          "literal": [
+            {
+              "hex": "05"
+            }
+          ]
+        },
+        {
+          "offset": 11200,
+          "length": 125
+        },
+        {
+          "literal": [
+            {
+              "hex": "1E0000000C269ED1D600000000000000018000000A6C6F6F745F656D7074"
+            }
+          ]
+        },
+        {
+          "offset": 111328,
+          "length": 83
+        },
+        {
+          "literal": [
+            {
+              "hex": "AF3DB4850000"
+            }
+          ]
+        },
+        {
+          "offset": 11456,
+          "length": 5130
+        },
+        {
+          "literal": [
+            {
+              "hex": "E87126B4000000000000000180000018"
+            },
+            {
+              "text": "stats_hunter_beacon_ally"
+            }
+          ]
+        },
+        {
+          "offset": 8896,
+          "length": 42
+        },
+        {
+          "literal": [
+            {
+              "hex": "02580000000A00"
+            }
+          ]
+        },
+        {
+          "offset": 3584,
+          "length": 49
+        },
+        {
+          "literal": [
+            {
+              "hex": "000A3B83126F42F80000B64467E7000000000000000180"
+            }
+          ]
+        },
+        {
+          "offset": 90496,
+          "length": 39
+        },
+        {
+          "offset": 69632,
+          "length": 151
+        },
+        {
+          "literal": [
+            {
+              "hex": "145E0DA1000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 16128,
+          "length": 8760
+        },
+        {
+          "literal": [
+            {
+              "hex": "A2DC7A34000000000000000180000014"
+            },
+            {
+              "text": "stats_beacon_android"
+            }
+          ]
+        },
+        {
+          "offset": 8896,
+          "length": 42
+        },
+        {
+          "literal": [
+            {
+              "hex": "0898"
+            }
+          ]
+        },
+        {
+          "offset": 125248,
+          "length": 56
+        },
+        {
+          "literal": [
+            {
+              "hex": "3CA3D7"
+            }
+          ]
+        },
+        {
+          "offset": 24192,
+          "length": 69
+        },
+        {
+          "literal": [
+            {
+              "hex": "1E00000000269ED1D600000000000000018000000A6C6F6F745F656D7074"
+            }
+          ]
+        },
+        {
+          "offset": 111328,
+          "length": 127
+        },
+        {
+          "offset": 26176,
+          "length": 122
+        },
+        {
+          "offset": 46944,
+          "length": 208
+        },
+        {
+          "literal": [
+            {
+              "hex": "000000000000"
+            }
+          ]
+        },
+        {
+          "offset": 4288,
+          "length": 107
+        },
+        {
+          "literal": [
+            {
+              "hex": "20000041C80000EE9E0FA600000000"
+            }
+          ]
+        },
+        {
+          "offset": 24896,
+          "length": 105721
+        }
+      ]
+    },
+    {
+      "record": 3678,
+      "size": 2780546,
+      "headerChecksum": 251,
+      "edits": [
+        {
+          "literal": [
+            {
+              "hex": "FC89C5A395AD50550000000000000000000000006A6D2A00000000FF8000001F"
+            }
+          ]
+        },
+        {
+          "offset": 32,
+          "length": 415
+        },
+        {
+          "literal": [
+            {
+              "hex": "1C636861725F68756E7465725F626561636F6E5F636F6D70616E696F6E800000"
+            }
+          ]
+        },
+        {
+          "offset": 447,
+          "length": 272
+        },
+        {
+          "literal": [
+            {
+              "hex": "13"
+            },
+            {
+              "text": "char_beacon_android"
+            },
+            {
+              "hex": "00800000"
+            }
+          ]
+        },
+        {
+          "offset": 719,
+          "length": 164
+        },
+        {
+          "literal": [
+            {
+              "hex": "14636861725F626561636F6E5F677561726469616E800000"
+            }
+          ]
+        },
+        {
+          "offset": 883,
+          "length": 7532
+        },
+        {
+          "literal": [
+            {
+              "hex": "FF"
+            }
+          ]
+        },
+        {
+          "offset": 8416,
+          "length": 291317
+        },
+        {
+          "literal": [
+            {
+              "hex": "3B2F4BA700000000000000018000001C"
+            },
+            {
+              "text": "char_hunter_beacon_companion"
+            }
+          ]
+        },
+        {
+          "offset": 147424,
+          "length": 109
+        },
+        {
+          "literal": [
+            {
+              "hex": "14"
+            }
+          ]
+        },
+        {
+          "offset": 1158336,
+          "length": 97
+        },
+        {
+          "offset": 2470688,
+          "length": 37
+        },
+        {
+          "literal": [
+            {
+              "hex": "5B"
+            }
+          ]
+        },
+        {
+          "offset": 391072,
+          "length": 69
+        },
+        {
+          "literal": [
+            {
+              "text": "hunter.descripti"
+            }
+          ]
+        },
+        {
+          "offset": 116128,
+          "length": 103
+        },
+        {
+          "offset": 267104,
+          "length": 3756
+        },
+        {
+          "literal": [
+            {
+              "hex": "E87126B4000000000000000180000018"
+            },
+            {
+              "text": "stats_hunter_beacon_ally"
+            },
+            {
+              "hex": "00000000000000000000000180"
+            }
+          ]
+        },
+        {
+          "offset": 324448,
+          "length": 196
+        },
+        {
+          "offset": 1707328,
+          "length": 245
+        },
+        {
+          "literal": [
+            {
+              "hex": "0409C7"
+            }
+          ]
+        },
+        {
+          "offset": 1706112,
+          "length": 61
+        },
+        {
+          "literal": [
+            {
+              "hex": "00"
+            }
+          ]
+        },
+        {
+          "offset": 18816,
+          "length": 139
+        },
+        {
+          "literal": [
+            {
+              "hex": "9D7226"
+            }
+          ]
+        },
+        {
+          "offset": 1773888,
+          "length": 1244
+        },
+        {
+          "offset": 957248,
+          "length": 128
+        },
+        {
+          "literal": [
+            {
+              "hex": "13"
+            }
+          ]
+        },
+        {
+          "offset": 200128,
+          "length": 378
+        },
+        {
+          "literal": [
+            {
+              "hex": "90"
+            }
+          ]
+        },
+        {
+          "offset": 326752,
+          "length": 83
+        },
+        {
+          "offset": 204288,
+          "length": 112
+        },
+        {
+          "literal": [
+            {
+              "hex": "17D6923300000000"
+            }
+          ]
+        },
+        {
+          "offset": 273504,
+          "length": 315974
+        },
+        {
+          "literal": [
+            {
+              "hex": "531B1ABD000000000000000180000013"
+            },
+            {
+              "text": "char_beacon_android"
+            },
+            {
+              "hex": "00"
+            }
+          ]
+        },
+        {
+          "offset": 147424,
+          "length": 37
+        },
+        {
+          "literal": [
+            {
+              "hex": "910080"
+            }
+          ]
+        },
+        {
+          "offset": 415808,
+          "length": 69
+        },
+        {
+          "literal": [
+            {
+              "hex": "3B94246F000000000000000180000007414E44524F49440000000000"
+            }
+          ]
+        },
+        {
+          "offset": 12928,
+          "length": 70
+        },
+        {
+          "offset": 2470688,
+          "length": 37
+        },
+        {
+          "literal": [
+            {
+              "hex": "6A"
+            }
+          ]
+        },
+        {
+          "offset": 391072,
+          "length": 69
+        },
+        {
+          "literal": [
+            {
+              "hex": "726F626F7469635F616E64726F6964"
+            }
+          ]
+        },
+        {
+          "offset": 558720,
+          "length": 2314
+        },
+        {
+          "literal": [
+            {
+              "hex": "A2DC7A34000000000000000180000014"
+            },
+            {
+              "text": "stats_beacon_android"
+            },
+            {
+              "hex": "0000000000000000000000018000000330783000024E21DF3F"
+            }
+          ]
+        },
+        {
+          "offset": 1540768,
+          "length": 184
+        },
+        {
+          "literal": [
+            {
+              "hex": "2A8F156C000000000000000180000012636861725F616E6472"
+            }
+          ]
+        },
+        {
+          "offset": 561312,
+          "length": 90561
+        },
+        {
+          "literal": [
+            {
+              "hex": "F9AC2843000000000000000180000014"
+            },
+            {
+              "text": "char_beacon_guardian"
+            }
+          ]
+        },
+        {
+          "offset": 147424,
+          "length": 35
+        },
+        {
+          "offset": 13376,
+          "length": 74
+        },
+        {
+          "literal": [
+            {
+              "hex": "1B3E1E61000000000000000180"
+            }
+          ]
+        },
+        {
+          "offset": 638400,
+          "length": 5337
+        },
+        {
+          "literal": [
+            {
+              "hex": "F9B9A68C000000000000000180000015"
+            },
+            {
+              "text": "stats_beacon_guardian"
+            },
+            {
+              "hex": "00000000000000000000000000000180"
+            }
+          ]
+        },
+        {
+          "offset": 324448,
+          "length": 191
+        },
+        {
+          "literal": [
+            {
+              "hex": "193F800000E31270180000000000000001800000106368"
+            }
+          ]
+        },
+        {
+          "offset": 644000,
+          "length": 2058598
+        }
+      ]
+    }
+  ],
+  "version": 1
+}
